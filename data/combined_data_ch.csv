@@ -1,0 +1,1323 @@
+Date,HomeTeam,AwayTeam,FTHG,FTAG,Season_End_Year,xG_Home,xG_Away
+2018-08-03,Reading,Derby County,1,2,2019,0.9,0.7
+2018-08-04,Birmingham City,Norwich City,2,2,2019,1.3,1.8
+2018-08-04,Bristol City,Nott'ham Forest,1,1,2019,0.4,0.7
+2018-08-04,Millwall,Middlesbrough,2,2,2019,2.2,1.8
+2018-08-05,Leeds United,Stoke City,3,1,2019,1.6,1.9
+2018-08-06,Hull City,Aston Villa,1,3,2019,0.8,0.9
+2018-08-11,Middlesbrough,Birmingham City,1,0,2019,1.5,0.5
+2018-08-11,Nott'ham Forest,Reading,1,0,2019,1.2,1.0
+2018-08-11,Stoke City,Brentford,1,1,2019,1.3,0.9
+2018-08-11,Aston Villa,Wigan Athletic,3,2,2019,1.9,1.2
+2018-08-11,Derby County,Leeds United,1,4,2019,0.9,1.7
+2018-08-17,Birmingham City,Swansea City,0,0,2019,1.5,0.2
+2018-08-18,Millwall,Derby County,2,1,2019,1.1,0.7
+2018-08-18,Bristol City,Middlesbrough,0,2,2019,0.8,1.9
+2018-08-18,Ipswich Town,Aston Villa,1,1,2019,0.8,0.5
+2018-08-18,Wigan Athletic,Nott'ham Forest,2,2,2019,3.7,1.3
+2018-08-21,Derby County,Ipswich Town,2,0,2019,0.4,0.5
+2018-08-21,Swansea City,Leeds United,2,2,2019,0.9,1.2
+2018-08-22,Aston Villa,Brentford,2,2,2019,1.0,1.6
+2018-08-22,Stoke City,Wigan Athletic,0,3,2019,0.5,2.5
+2018-08-25,Norwich City,Leeds United,0,3,2019,0.5,0.6
+2018-08-25,Stoke City,Hull City,2,0,2019,1.0,0.2
+2018-08-25,Swansea City,Bristol City,0,1,2019,0.6,1.7
+2018-08-25,Aston Villa,Reading,1,1,2019,1.7,2.1
+2018-08-25,Nott'ham Forest,Birmingham City,2,2,2019,0.4,0.7
+2018-08-31,Leeds United,Middlesbrough,0,0,2019,0.4,0.5
+2018-09-01,Hull City,Derby County,1,2,2019,1.3,1.4
+2018-09-01,Brentford,Nott'ham Forest,2,1,2019,1.9,0.2
+2018-09-01,Millwall,Swansea City,1,2,2019,1.3,1.2
+2018-09-02,Ipswich Town,Norwich City,1,1,2019,1.5,0.8
+2018-09-15,Hull City,Ipswich Town,2,0,2019,1.5,0.3
+2018-09-15,Brentford,Wigan Athletic,2,0,2019,3.3,0.7
+2018-09-15,Norwich City,Middlesbrough,1,0,2019,0.7,0.6
+2018-09-15,Millwall,Leeds United,1,1,2019,1.6,1.4
+2018-09-15,Swansea City,Nott'ham Forest,0,0,2019,0.2,0.8
+2018-09-18,Wigan Athletic,Hull City,2,1,2019,1.6,0.6
+2018-09-18,Ipswich Town,Brentford,1,1,2019,0.7,1.1
+2018-09-18,Stoke City,Swansea City,1,0,2019,2.0,0.8
+2018-09-19,Reading,Norwich City,1,2,2019,0.9,0.6
+2018-09-21,Wigan Athletic,Bristol City,1,0,2019,0.6,0.8
+2018-09-22,Leeds United,Birmingham City,1,2,2019,1.0,0.2
+2018-09-22,Derby County,Brentford,3,1,2019,1.9,0.5
+2018-09-22,Middlesbrough,Swansea City,0,0,2019,0.7,0.3
+2018-09-22,Reading,Hull City,3,0,2019,1.9,1.0
+2018-09-28,Bristol City,Aston Villa,1,1,2019,0.3,0.5
+2018-09-29,Norwich City,Wigan Athletic,1,0,2019,1.4,0.5
+2018-09-29,Brentford,Reading,2,2,2019,2.4,2.1
+2018-09-29,Hull City,Middlesbrough,1,1,2019,1.5,1.1
+2018-09-29,Birmingham City,Ipswich Town,2,2,2019,2.3,0.5
+2018-10-02,Hull City,Leeds United,0,1,2019,0.7,1.7
+2018-10-02,Wigan Athletic,Swansea City,0,0,2019,1.3,1.5
+2018-10-02,Ipswich Town,Middlesbrough,0,2,2019,0.4,1.0
+2018-10-02,Brentford,Birmingham City,1,1,2019,0.8,1.5
+2018-10-03,Derby County,Norwich City,1,1,2019,1.1,0.9
+2018-10-03,Nott'ham Forest,Millwall,2,2,2019,0.3,2.3
+2018-10-06,Leeds United,Brentford,1,1,2019,1.2,1.6
+2018-10-06,Middlesbrough,Nott'ham Forest,0,2,2019,1.4,1.2
+2018-10-06,Swansea City,Ipswich Town,2,3,2019,2.3,0.9
+2018-10-06,Norwich City,Stoke City,0,1,2019,0.7,0.7
+2018-10-06,Millwall,Aston Villa,2,1,2019,1.1,0.8
+2018-10-20,Nott'ham Forest,Norwich City,1,2,2019,0.8,2.4
+2018-10-20,Aston Villa,Swansea City,1,0,2019,1.8,1.5
+2018-10-20,Reading,Millwall,3,1,2019,1.9,2.7
+2018-10-20,Brentford,Bristol City,0,1,2019,1.4,1.7
+2018-10-20,Stoke City,Birmingham City,0,1,2019,1.5,1.2
+2018-10-23,Millwall,Wigan Athletic,2,1,2019,2.3,1.5
+2018-10-23,Norwich City,Aston Villa,2,1,2019,0.7,0.6
+2018-10-23,Birmingham City,Reading,2,1,2019,1.6,1.1
+2018-10-24,Bristol City,Hull City,1,0,2019,1.0,1.1
+2018-10-24,Leeds United,Ipswich Town,2,0,2019,1.2,0.2
+2018-10-27,Middlesbrough,Derby County,1,1,2019,1.2,1.3
+2018-10-27,Millwall,Ipswich Town,3,0,2019,1.2,0.1
+2018-10-27,Norwich City,Brentford,1,0,2019,1.3,0.9
+2018-10-27,Bristol City,Stoke City,0,1,2019,2.0,0.5
+2018-10-27,Swansea City,Reading,2,0,2019,4.1,0.9
+2018-10-27,Leeds United,Nott'ham Forest,1,1,2019,1.7,0.2
+2018-11-03,Derby County,Birmingham City,3,1,2019,2.1,0.3
+2018-11-03,Reading,Bristol City,3,2,2019,0.4,3.2
+2018-11-03,Brentford,Millwall,2,0,2019,1.7,1.1
+2018-11-03,Stoke City,Middlesbrough,0,0,2019,0.6,0.8
+2018-11-04,Wigan Athletic,Leeds United,1,2,2019,0.2,2.4
+2018-11-10,Nott'ham Forest,Stoke City,0,0,2019,0.9,0.7
+2018-11-10,Norwich City,Millwall,4,3,2019,2.4,0.8
+2018-11-10,Middlesbrough,Wigan Athletic,2,0,2019,2.3,1.2
+2018-11-10,Reading,Ipswich Town,2,2,2019,1.0,0.8
+2018-11-10,Birmingham City,Hull City,3,3,2019,1.9,2.0
+2018-11-10,Derby County,Aston Villa,0,3,2019,0.9,2.7
+2018-11-24,Hull City,Nott'ham Forest,0,2,2019,0.3,1.4
+2018-11-24,Leeds United,Bristol City,2,0,2019,1.6,0.3
+2018-11-24,Wigan Athletic,Reading,0,0,2019,2.0,0.8
+2018-11-24,Swansea City,Norwich City,1,4,2019,1.2,1.6
+2018-11-24,Brentford,Middlesbrough,1,2,2019,0.9,1.7
+2018-11-25,Aston Villa,Birmingham City,4,2,2019,2.5,1.6
+2018-11-27,Hull City,Norwich City,0,0,2019,0.9,1.1
+2018-11-27,Leeds United,Reading,1,0,2019,2.9,1.2
+2018-11-28,Millwall,Birmingham City,0,2,2019,0.9,1.3
+2018-11-28,Ipswich Town,Bristol City,2,3,2019,0.6,1.7
+2018-11-28,Aston Villa,Nott'ham Forest,5,5,2019,3.5,1.5
+2018-11-28,Stoke City,Derby County,2,1,2019,0.8,1.2
+2018-12-01,Reading,Stoke City,2,2,2019,1.6,2.4
+2018-12-01,Derby County,Swansea City,2,1,2019,0.9,0.4
+2018-12-01,Nott'ham Forest,Ipswich Town,2,0,2019,2.8,0.7
+2018-12-01,Middlesbrough,Aston Villa,0,3,2019,0.5,2.8
+2018-12-02,Bristol City,Millwall,1,1,2019,0.9,0.2
+2018-12-08,Millwall,Hull City,2,2,2019,1.3,1.2
+2018-12-08,Wigan Athletic,Derby County,0,1,2019,1.0,1.6
+2018-12-08,Brentford,Swansea City,2,3,2019,2.2,2.2
+2018-12-08,Birmingham City,Bristol City,0,1,2019,0.6,0.3
+2018-12-08,Stoke City,Ipswich Town,2,0,2019,0.8,0.7
+2018-12-15,Ipswich Town,Wigan Athletic,1,0,2019,0.1,1.5
+2018-12-15,Hull City,Brentford,2,0,2019,1.5,0.9
+2018-12-15,Aston Villa,Stoke City,2,2,2019,2.2,1.6
+2018-12-15,Bristol City,Norwich City,2,2,2019,0.7,1.0
+2018-12-17,Derby County,Nott'ham Forest,0,0,2019,0.9,0.8
+2018-12-22,Reading,Middlesbrough,0,1,2019,0.9,2.4
+2018-12-22,Derby County,Bristol City,1,1,2019,2.4,1.6
+2018-12-22,Stoke City,Millwall,1,0,2019,0.3,1.2
+2018-12-22,Wigan Athletic,Birmingham City,0,3,2019,0.5,1.8
+2018-12-22,Hull City,Swansea City,3,2,2019,3.6,1.1
+2018-12-23,Aston Villa,Leeds United,2,3,2019,0.8,1.0
+2018-12-26,Bristol City,Brentford,1,1,2019,0.5,0.9
+2018-12-26,Birmingham City,Stoke City,2,0,2019,1.0,0.7
+2018-12-26,Millwall,Reading,1,0,2019,1.5,0.4
+2018-12-26,Norwich City,Nott'ham Forest,3,3,2019,4.0,0.7
+2018-12-26,Swansea City,Aston Villa,0,1,2019,2.5,1.2
+2018-12-29,Swansea City,Wigan Athletic,2,2,2019,1.8,2.3
+2018-12-29,Norwich City,Derby County,3,4,2019,2.3,1.7
+2018-12-29,Middlesbrough,Ipswich Town,2,0,2019,2.1,0.7
+2018-12-29,Millwall,Nott'ham Forest,1,0,2019,1.3,0.4
+2018-12-29,Leeds United,Hull City,0,2,2019,1.2,1.3
+2018-12-29,Birmingham City,Brentford,0,0,2019,0.2,0.4
+2019-01-01,Nott'ham Forest,Leeds United,4,2,2019,1.6,2.1
+2019-01-01,Reading,Swansea City,1,4,2019,0.7,2.4
+2019-01-01,Brentford,Norwich City,1,1,2019,1.1,0.5
+2019-01-01,Ipswich Town,Millwall,2,3,2019,1.3,2.4
+2019-01-01,Derby County,Middlesbrough,1,1,2019,0.5,1.1
+2019-01-01,Stoke City,Bristol City,0,2,2019,2.0,0.8
+2019-01-11,Leeds United,Derby County,2,0,2019,2.7,0.3
+2019-01-12,Brentford,Stoke City,3,1,2019,1.1,0.1
+2019-01-12,Reading,Nott'ham Forest,2,0,2019,0.6,0.4
+2019-01-12,Birmingham City,Middlesbrough,1,2,2019,1.0,1.6
+2019-01-12,Wigan Athletic,Aston Villa,3,0,2019,2.0,0.4
+2019-01-18,Norwich City,Birmingham City,3,1,2019,1.3,0.4
+2019-01-19,Derby County,Reading,2,1,2019,1.2,1.0
+2019-01-19,Nott'ham Forest,Bristol City,0,1,2019,0.9,1.4
+2019-01-19,Stoke City,Leeds United,2,1,2019,1.1,0.8
+2019-01-19,Aston Villa,Hull City,2,2,2019,1.8,2.3
+2019-01-19,Middlesbrough,Millwall,1,1,2019,1.8,1.6
+2019-01-26,Aston Villa,Ipswich Town,2,1,2019,3.0,0.9
+2019-01-26,Nott'ham Forest,Wigan Athletic,3,1,2019,1.0,2.5
+2019-01-29,Swansea City,Birmingham City,3,3,2019,2.0,0.4
+2019-02-02,Reading,Aston Villa,0,0,2019,0.4,1.4
+2019-02-02,Hull City,Stoke City,2,0,2019,1.1,1.1
+2019-02-02,Birmingham City,Nott'ham Forest,2,0,2019,1.5,0.6
+2019-02-02,Bristol City,Swansea City,2,0,2019,2.0,0.4
+2019-02-02,Leeds United,Norwich City,1,3,2019,1.2,1.5
+2019-02-09,Middlesbrough,Leeds United,1,1,2019,1.7,2.1
+2019-02-09,Swansea City,Millwall,1,0,2019,1.5,1.0
+2019-02-09,Derby County,Hull City,2,0,2019,1.7,0.9
+2019-02-09,Nott'ham Forest,Brentford,2,1,2019,3.2,1.8
+2019-02-10,Norwich City,Ipswich Town,3,0,2019,1.6,0.7
+2019-02-13,Brentford,Aston Villa,1,0,2019,2.1,0.7
+2019-02-13,Leeds United,Swansea City,2,1,2019,1.4,1.3
+2019-02-13,Ipswich Town,Derby County,1,1,2019,0.9,1.3
+2019-02-13,Wigan Athletic,Stoke City,0,0,2019,0.4,0.8
+2019-02-16,Ipswich Town,Stoke City,1,1,2019,0.4,1.6
+2019-02-20,Derby County,Millwall,0,1,2019,0.7,0.2
+2019-02-23,Brentford,Hull City,5,1,2019,2.5,0.8
+2019-02-23,Stoke City,Aston Villa,1,1,2019,0.4,0.5
+2019-02-23,Wigan Athletic,Ipswich Town,1,1,2019,4.9,1.6
+2019-02-23,Norwich City,Bristol City,3,2,2019,2.6,1.4
+2019-02-25,Nott'ham Forest,Derby County,1,0,2019,1.8,0.7
+2019-02-26,Hull City,Millwall,2,1,2019,1.1,1.0
+2019-02-26,Bristol City,Birmingham City,1,2,2019,1.7,0.8
+2019-03-02,Stoke City,Nott'ham Forest,2,0,2019,0.5,1.0
+2019-03-02,Hull City,Birmingham City,2,0,2019,2.6,1.6
+2019-03-02,Millwall,Norwich City,1,3,2019,1.7,2.0
+2019-03-02,Wigan Athletic,Middlesbrough,0,0,2019,0.6,1.7
+2019-03-02,Ipswich Town,Reading,1,2,2019,1.4,1.0
+2019-03-02,Aston Villa,Derby County,4,0,2019,2.2,0.1
+2019-03-05,Derby County,Wigan Athletic,2,1,2019,1.8,1.1
+2019-03-08,Norwich City,Swansea City,1,0,2019,0.4,0.5
+2019-03-09,Nott'ham Forest,Hull City,3,0,2019,2.2,1.3
+2019-03-09,Middlesbrough,Brentford,1,2,2019,1.3,1.5
+2019-03-09,Reading,Wigan Athletic,3,2,2019,0.7,2.4
+2019-03-09,Bristol City,Leeds United,0,1,2019,0.2,1.3
+2019-03-10,Birmingham City,Aston Villa,0,1,2019,1.2,2.1
+2019-03-12,Bristol City,Ipswich Town,1,1,2019,1.9,0.3
+2019-03-12,Reading,Leeds United,0,3,2019,0.7,1.6
+2019-03-13,Norwich City,Hull City,3,2,2019,1.9,0.7
+2019-03-13,Derby County,Stoke City,0,0,2019,0.9,0.6
+2019-03-13,Birmingham City,Millwall,0,2,2019,0.6,1.2
+2019-03-13,Nott'ham Forest,Aston Villa,1,3,2019,0.6,1.3
+2019-03-16,Aston Villa,Middlesbrough,3,0,2019,1.9,0.4
+2019-03-16,Ipswich Town,Nott'ham Forest,1,1,2019,2.0,2.0
+2019-03-16,Stoke City,Reading,0,0,2019,0.9,0.3
+2019-03-30,Leeds United,Millwall,3,2,2019,2.9,1.4
+2019-03-30,Nott'ham Forest,Swansea City,2,1,2019,0.6,1.0
+2019-03-30,Wigan Athletic,Brentford,0,0,2019,1.0,0.7
+2019-03-30,Ipswich Town,Hull City,0,2,2019,0.9,0.8
+2019-03-30,Middlesbrough,Norwich City,0,1,2019,1.3,1.0
+2019-04-02,Middlesbrough,Bristol City,0,1,2019,2.9,2.2
+2019-04-02,Swansea City,Brentford,3,0,2019,1.6,0.2
+2019-04-06,Bristol City,Wigan Athletic,2,2,2019,2.1,2.5
+2019-04-06,Birmingham City,Leeds United,1,0,2019,0.9,1.7
+2019-04-06,Swansea City,Middlesbrough,3,1,2019,3.9,0.7
+2019-04-06,Brentford,Derby County,3,3,2019,1.2,1.5
+2019-04-06,Hull City,Reading,3,1,2019,2.9,0.8
+2019-04-09,Swansea City,Stoke City,3,1,2019,3.5,0.5
+2019-04-10,Hull City,Wigan Athletic,2,1,2019,1.6,0.7
+2019-04-10,Norwich City,Reading,2,2,2019,2.7,0.5
+2019-04-10,Brentford,Ipswich Town,2,0,2019,2.1,0.9
+2019-04-13,Ipswich Town,Birmingham City,1,1,2019,1.2,1.6
+2019-04-13,Reading,Brentford,2,1,2019,2.3,1.0
+2019-04-13,Aston Villa,Bristol City,2,1,2019,3.7,0.8
+2019-04-13,Middlesbrough,Hull City,1,0,2019,2.3,1.3
+2019-04-14,Wigan Athletic,Norwich City,1,1,2019,2.1,1.8
+2019-04-19,Bristol City,Reading,1,1,2019,1.9,0.5
+2019-04-19,Millwall,Brentford,1,1,2019,0.5,0.9
+2019-04-19,Leeds United,Wigan Athletic,1,2,2019,3.5,1.0
+2019-04-19,Middlesbrough,Stoke City,1,0,2019,0.9,1.5
+2019-04-19,Birmingham City,Derby County,2,2,2019,2.2,1.5
+2019-04-22,Aston Villa,Millwall,1,0,2019,2.3,0.8
+2019-04-22,Stoke City,Norwich City,2,2,2019,1.1,1.5
+2019-04-22,Ipswich Town,Swansea City,0,1,2019,0.6,2.1
+2019-04-22,Nott'ham Forest,Middlesbrough,3,0,2019,3.1,0.2
+2019-04-22,Brentford,Leeds United,2,0,2019,0.7,1.0
+2019-04-27,Millwall,Stoke City,0,0,2019,1.3,1.3
+2019-04-27,Swansea City,Hull City,2,2,2019,2.2,1.8
+2019-04-27,Bristol City,Derby County,0,2,2019,1.9,1.6
+2019-04-27,Middlesbrough,Reading,2,1,2019,2.5,0.8
+2019-04-27,Birmingham City,Wigan Athletic,1,1,2019,0.7,2.0
+2019-04-28,Leeds United,Aston Villa,1,1,2019,1.2,1.1
+2019-04-30,Millwall,Bristol City,1,2,2019,1.8,1.3
+2019-05-01,Swansea City,Derby County,1,1,2019,1.4,0.6
+2019-05-05,Wigan Athletic,Millwall,1,0,2019,1.0,1.7
+2019-05-05,Ipswich Town,Leeds United,3,2,2019,0.7,4.2
+2019-05-05,Hull City,Bristol City,1,1,2019,1.3,2.1
+2019-05-05,Reading,Birmingham City,0,0,2019,1.4,1.6
+2019-05-05,Aston Villa,Norwich City,1,2,2019,1.0,2.0
+2019-08-03,Swansea City,Hull City,2,1,2020,1.8,0.6
+2019-08-03,Brentford,Birmingham City,0,1,2020,1.7,0.0
+2019-08-03,Barnsley,Fulham,1,0,2020,2.0,1.4
+2019-08-04,Bristol City,Leeds United,1,3,2020,0.8,2.0
+2019-08-05,Huddersfield,Derby County,1,2,2020,1.9,0.5
+2019-08-10,Leeds United,Nott'ham Forest,1,1,2020,1.9,1.1
+2019-08-10,Derby County,Swansea City,0,0,2020,1.8,0.7
+2019-08-10,Birmingham City,Bristol City,1,1,2020,0.9,1.7
+2019-08-10,Middlesbrough,Brentford,0,1,2020,0.7,1.2
+2019-08-10,Hull City,Reading,2,1,2020,1.6,1.4
+2019-08-16,Huddersfield,Fulham,1,2,2020,0.5,2.2
+2019-08-17,Brentford,Hull City,1,1,2020,1.3,1.5
+2019-08-17,Nott'ham Forest,Birmingham City,3,0,2020,2.2,0.4
+2019-08-17,Stoke City,Derby County,2,2,2020,2.5,1.6
+2019-08-17,Wigan Athletic,Leeds United,0,2,2020,0.4,3.3
+2019-08-20,Birmingham City,Barnsley,2,0,2020,1.7,0.3
+2019-08-20,Middlesbrough,Wigan Athletic,1,0,2020,1.3,0.6
+2019-08-20,Derby County,Bristol City,1,2,2020,2.0,0.9
+2019-08-21,Fulham,Millwall,4,0,2020,2.4,0.9
+2019-08-21,Leeds United,Brentford,1,0,2020,1.2,0.3
+2019-08-24,Huddersfield,Reading,0,2,2020,0.5,0.7
+2019-08-24,Stoke City,Leeds United,0,3,2020,0.3,2.4
+2019-08-24,Middlesbrough,Millwall,1,1,2020,0.5,2.2
+2019-08-24,Fulham,Nott'ham Forest,1,2,2020,1.2,1.1
+2019-08-24,Hull City,Bristol City,1,3,2020,2.3,2.0
+2019-08-25,Swansea City,Birmingham City,3,0,2020,1.7,0.2
+2019-08-31,Bristol City,Middlesbrough,2,2,2020,1.5,1.3
+2019-08-31,Birmingham City,Stoke City,2,1,2020,1.6,1.1
+2019-08-31,Leeds United,Swansea City,0,1,2020,2.0,0.5
+2019-08-31,Brentford,Derby County,3,0,2020,2.4,0.2
+2019-08-31,Millwall,Hull City,1,1,2020,1.7,1.0
+2019-08-31,Wigan Athletic,Barnsley,0,0,2020,1.1,1.2
+2019-09-14,Swansea City,Nott'ham Forest,0,1,2020,0.4,1.9
+2019-09-14,Stoke City,Bristol City,1,2,2020,1.0,1.6
+2019-09-14,Middlesbrough,Reading,1,0,2020,1.0,1.6
+2019-09-14,Hull City,Wigan Athletic,2,2,2020,2.1,1.3
+2019-09-15,Barnsley,Leeds United,0,2,2020,1.1,3.1
+2019-09-21,Leeds United,Derby County,1,1,2020,2.4,0.3
+2019-09-21,Bristol City,Swansea City,0,0,2020,1.2,1.1
+2019-09-21,Nott'ham Forest,Barnsley,1,0,2020,0.9,0.9
+2019-09-21,Brentford,Stoke City,0,0,2020,0.7,0.4
+2019-09-27,Fulham,Wigan Athletic,2,0,2020,1.8,0.2
+2019-09-27,Stoke City,Nott'ham Forest,2,3,2020,1.9,1.1
+2019-09-28,Huddersfield,Millwall,1,1,2020,1.4,1.6
+2019-09-28,Derby County,Birmingham City,3,2,2020,1.4,1.9
+2019-09-28,Swansea City,Reading,1,1,2020,1.9,0.8
+2019-09-29,Barnsley,Brentford,1,3,2020,0.7,3.2
+2019-10-01,Wigan Athletic,Birmingham City,1,0,2020,0.6,0.7
+2019-10-01,Stoke City,Huddersfield,0,1,2020,1.7,0.8
+2019-10-01,Reading,Fulham,1,4,2020,0.7,2.2
+2019-10-02,Brentford,Bristol City,1,1,2020,1.0,0.8
+2019-10-02,Barnsley,Derby County,2,2,2020,1.9,2.3
+2019-10-04,Birmingham City,Middlesbrough,2,1,2020,2.2,1.1
+2019-10-05,Huddersfield,Hull City,3,0,2020,0.9,0.8
+2019-10-05,Swansea City,Stoke City,1,2,2020,2.1,2.8
+2019-10-05,Bristol City,Reading,1,0,2020,1.2,1.1
+2019-10-05,Millwall,Leeds United,2,1,2020,1.7,0.9
+2019-10-05,Nott'ham Forest,Brentford,1,0,2020,0.7,0.5
+2019-10-19,Barnsley,Swansea City,1,1,2020,1.6,2.5
+2019-10-19,Brentford,Millwall,3,2,2020,2.5,1.6
+2019-10-19,Stoke City,Fulham,2,0,2020,1.7,0.8
+2019-10-19,Leeds United,Birmingham City,1,0,2020,2.0,0.9
+2019-10-20,Wigan Athletic,Nott'ham Forest,1,0,2020,1.3,1.5
+2019-10-22,Swansea City,Brentford,0,3,2020,1.1,0.8
+2019-10-23,Derby County,Wigan Athletic,1,0,2020,1.3,1.5
+2019-10-23,Huddersfield,Middlesbrough,0,0,2020,0.6,2.6
+2019-10-23,Nott'ham Forest,Hull City,1,2,2020,1.3,2.4
+2019-10-26,Millwall,Stoke City,2,0,2020,1.2,0.2
+2019-10-26,Hull City,Derby County,2,0,2020,1.7,1.5
+2019-10-26,Middlesbrough,Fulham,0,0,2020,1.3,0.5
+2019-10-26,Huddersfield,Barnsley,2,1,2020,1.7,1.2
+2019-10-27,Bristol City,Wigan Athletic,2,2,2020,1.5,1.7
+2019-11-01,Barnsley,Bristol City,2,2,2020,1.8,1.0
+2019-11-02,Wigan Athletic,Swansea City,1,2,2020,1.5,0.4
+2019-11-02,Reading,Millwall,2,1,2020,0.6,1.4
+2019-11-02,Fulham,Hull City,0,3,2020,0.4,1.5
+2019-11-02,Brentford,Huddersfield,0,1,2020,0.4,0.2
+2019-11-02,Derby County,Middlesbrough,2,0,2020,1.8,0.7
+2019-11-09,Nott'ham Forest,Derby County,1,0,2020,0.8,1.0
+2019-11-09,Birmingham City,Fulham,0,1,2020,1.4,1.7
+2019-11-09,Wigan Athletic,Brentford,0,3,2020,0.2,0.6
+2019-11-09,Barnsley,Stoke City,2,4,2020,0.9,1.7
+2019-11-23,Huddersfield,Birmingham City,1,1,2020,1.7,1.5
+2019-11-23,Stoke City,Wigan Athletic,2,1,2020,2.5,0.9
+2019-11-23,Swansea City,Millwall,0,1,2020,1.2,1.0
+2019-11-23,Bristol City,Nott'ham Forest,0,0,2020,1.2,0.8
+2019-11-23,Brentford,Reading,1,0,2020,1.4,0.8
+2019-11-24,Middlesbrough,Hull City,2,2,2020,1.5,1.0
+2019-11-26,Huddersfield,Swansea City,1,1,2020,1.6,0.8
+2019-11-26,Millwall,Wigan Athletic,2,2,2020,0.5,1.2
+2019-11-26,Fulham,Derby County,3,0,2020,2.2,0.7
+2019-11-26,Reading,Leeds United,0,1,2020,0.4,1.7
+2019-11-27,Middlesbrough,Barnsley,1,0,2020,2.2,0.7
+2019-11-29,Swansea City,Fulham,1,2,2020,1.9,1.5
+2019-11-30,Leeds United,Middlesbrough,4,0,2020,1.7,0.4
+2019-11-30,Barnsley,Hull City,3,1,2020,0.9,1.7
+2019-11-30,Birmingham City,Millwall,1,1,2020,1.0,0.6
+2019-11-30,Wigan Athletic,Reading,1,3,2020,1.2,3.2
+2019-11-30,Bristol City,Huddersfield,5,2,2020,2.2,0.6
+2019-12-06,Millwall,Nott'ham Forest,2,2,2020,2.4,1.8
+2019-12-07,Huddersfield,Leeds United,0,2,2020,1.6,1.6
+2019-12-07,Fulham,Bristol City,1,2,2020,2.0,2.1
+2019-12-07,Hull City,Stoke City,2,1,2020,2.5,0.3
+2019-12-07,Reading,Birmingham City,2,3,2020,1.7,1.2
+2019-12-10,Bristol City,Millwall,1,2,2020,0.9,1.0
+2019-12-10,Leeds United,Hull City,2,0,2020,0.8,0.5
+2019-12-10,Nott'ham Forest,Middlesbrough,1,1,2020,0.8,1.2
+2019-12-11,Barnsley,Reading,1,1,2020,2.1,0.9
+2019-12-14,Derby County,Millwall,0,1,2020,1.0,0.7
+2019-12-14,Brentford,Fulham,1,0,2020,2.5,0.8
+2019-12-14,Swansea City,Middlesbrough,3,1,2020,1.2,0.5
+2019-12-14,Stoke City,Reading,0,0,2020,0.6,0.2
+2019-12-14,Wigan Athletic,Huddersfield,1,1,2020,0.7,0.4
+2019-12-20,Middlesbrough,Stoke City,2,1,2020,0.8,1.2
+2019-12-21,Fulham,Leeds United,2,1,2020,1.1,1.7
+2019-12-21,Hull City,Birmingham City,3,0,2020,1.8,1.0
+2019-12-21,Huddersfield,Nott'ham Forest,2,1,2020,1.5,0.8
+2019-12-21,Reading,Derby County,3,0,2020,2.8,2.0
+2019-12-21,Millwall,Barnsley,1,2,2020,2.1,0.6
+2019-12-26,Brentford,Swansea City,3,1,2020,2.3,1.2
+2019-12-26,Wigan Athletic,Derby County,1,1,2020,1.6,0.6
+2019-12-26,Middlesbrough,Huddersfield,1,0,2020,2.0,1.5
+2019-12-26,Hull City,Nott'ham Forest,0,2,2020,1.3,1.6
+2019-12-29,Swansea City,Barnsley,0,0,2020,1.5,1.3
+2019-12-29,Birmingham City,Leeds United,4,5,2020,2.2,1.5
+2019-12-29,Nott'ham Forest,Wigan Athletic,1,0,2020,0.7,2.0
+2019-12-29,Fulham,Stoke City,1,0,2020,2.0,0.5
+2019-12-29,Millwall,Brentford,1,0,2020,0.5,0.6
+2020-01-01,Birmingham City,Wigan Athletic,2,3,2020,1.2,1.9
+2020-01-01,Fulham,Reading,1,2,2020,1.7,2.1
+2020-01-01,Huddersfield,Stoke City,2,5,2020,0.7,2.1
+2020-01-01,Bristol City,Brentford,0,4,2020,0.3,3.4
+2020-01-02,Derby County,Barnsley,2,1,2020,2.7,1.8
+2020-01-11,Wigan Athletic,Bristol City,0,2,2020,1.5,1.6
+2020-01-11,Middlesbrough,Derby County,2,2,2020,2.1,0.8
+2020-01-11,Barnsley,Huddersfield,2,1,2020,1.4,1.0
+2020-01-11,Stoke City,Millwall,0,0,2020,0.6,0.2
+2020-01-11,Hull City,Fulham,0,1,2020,1.2,0.1
+2020-01-11,Reading,Nott'ham Forest,1,1,2020,1.6,0.7
+2020-01-17,Fulham,Middlesbrough,1,0,2020,3.2,0.8
+2020-01-18,Bristol City,Barnsley,1,0,2020,1.4,1.3
+2020-01-18,Swansea City,Wigan Athletic,2,1,2020,1.9,0.8
+2020-01-18,Millwall,Reading,2,0,2020,1.5,0.6
+2020-01-18,Huddersfield,Brentford,0,0,2020,0.5,0.6
+2020-01-18,Derby County,Hull City,1,0,2020,0.9,1.0
+2020-01-21,Middlesbrough,Birmingham City,1,1,2020,1.7,0.9
+2020-01-22,Nott'ham Forest,Reading,1,1,2020,1.1,0.5
+2020-01-25,Stoke City,Swansea City,2,0,2020,2.1,0.6
+2020-01-28,Brentford,Nott'ham Forest,0,1,2020,0.9,0.6
+2020-01-28,Leeds United,Millwall,3,2,2020,4.1,2.3
+2020-01-28,Hull City,Huddersfield,1,2,2020,2.2,1.2
+2020-01-28,Reading,Bristol City,0,1,2020,1.4,1.6
+2020-01-31,Derby County,Stoke City,4,0,2020,1.1,0.3
+2020-02-01,Hull City,Brentford,1,5,2020,0.5,3.0
+2020-02-01,Fulham,Huddersfield,3,2,2020,0.9,2.0
+2020-02-01,Leeds United,Wigan Athletic,0,1,2020,1.8,0.3
+2020-02-01,Birmingham City,Nott'ham Forest,2,1,2020,2.6,2.2
+2020-02-07,Bristol City,Birmingham City,1,3,2020,2.4,1.8
+2020-02-08,Brentford,Middlesbrough,3,2,2020,1.7,1.3
+2020-02-08,Swansea City,Derby County,2,3,2020,2.0,0.9
+2020-02-08,Reading,Hull City,1,1,2020,1.3,1.2
+2020-02-08,Nott'ham Forest,Leeds United,2,0,2020,1.8,1.7
+2020-02-11,Brentford,Leeds United,1,1,2020,0.8,1.2
+2020-02-11,Barnsley,Birmingham City,0,1,2020,0.4,1.2
+2020-02-11,Wigan Athletic,Middlesbrough,2,2,2020,0.3,0.4
+2020-02-12,Millwall,Fulham,1,1,2020,2.2,1.0
+2020-02-12,Bristol City,Derby County,3,2,2020,3.4,1.3
+2020-02-14,Hull City,Swansea City,4,4,2020,1.9,2.3
+2020-02-15,Birmingham City,Brentford,1,1,2020,1.6,1.0
+2020-02-15,Derby County,Huddersfield,1,1,2020,0.6,1.1
+2020-02-15,Fulham,Barnsley,0,3,2020,1.4,2.2
+2020-02-15,Leeds United,Bristol City,1,0,2020,2.7,0.2
+2020-02-21,Derby County,Fulham,1,1,2020,1.9,1.5
+2020-02-22,Wigan Athletic,Millwall,1,0,2020,0.8,1.5
+2020-02-22,Leeds United,Reading,1,0,2020,1.7,1.0
+2020-02-22,Barnsley,Middlesbrough,1,0,2020,1.4,0.3
+2020-02-22,Swansea City,Huddersfield,3,1,2020,2.6,1.3
+2020-02-25,Huddersfield,Bristol City,2,1,2020,3.4,1.6
+2020-02-26,Middlesbrough,Leeds United,0,1,2020,0.6,2.1
+2020-02-26,Hull City,Barnsley,0,1,2020,1.0,2.1
+2020-02-26,Millwall,Birmingham City,0,0,2020,0.8,0.6
+2020-02-26,Fulham,Swansea City,1,0,2020,1.7,0.8
+2020-02-26,Reading,Wigan Athletic,0,3,2020,1.3,1.1
+2020-02-29,Hull City,Leeds United,0,4,2020,0.4,1.4
+2020-02-29,Millwall,Bristol City,1,1,2020,2.4,0.2
+2020-02-29,Reading,Barnsley,2,0,2020,0.8,2.1
+2020-03-02,Middlesbrough,Nott'ham Forest,2,2,2020,1.7,2.0
+2020-03-06,Nott'ham Forest,Millwall,0,3,2020,1.1,1.4
+2020-03-07,Bristol City,Fulham,1,1,2020,1.8,1.5
+2020-03-07,Birmingham City,Reading,1,3,2020,2.1,1.0
+2020-03-07,Stoke City,Hull City,5,1,2020,2.7,0.8
+2020-03-07,Leeds United,Huddersfield,2,0,2020,1.9,0.3
+2020-06-20,Middlesbrough,Swansea City,0,3,2020,1.0,3.6
+2020-06-20,Fulham,Brentford,0,2,2020,0.6,1.4
+2020-06-20,Millwall,Derby County,2,3,2020,1.7,1.4
+2020-06-20,Reading,Stoke City,1,1,2020,0.5,1.1
+2020-06-20,Huddersfield,Wigan Athletic,0,2,2020,0.5,1.2
+2020-06-27,Derby County,Reading,2,1,2020,1.5,1.0
+2020-06-27,Barnsley,Millwall,0,0,2020,0.5,0.7
+2020-06-27,Leeds United,Fulham,3,0,2020,0.9,0.6
+2020-06-27,Stoke City,Middlesbrough,0,2,2020,2.1,0.7
+2020-06-27,Birmingham City,Hull City,3,3,2020,1.4,1.4
+2020-06-28,Nott'ham Forest,Huddersfield,3,1,2020,2.4,1.7
+2020-06-30,Millwall,Swansea City,1,1,2020,1.7,0.9
+2020-06-30,Reading,Brentford,0,3,2020,0.2,2.3
+2020-06-30,Wigan Athletic,Stoke City,3,0,2020,2.4,0.8
+2020-07-01,Nott'ham Forest,Bristol City,1,0,2020,0.6,1.0
+2020-07-01,Birmingham City,Huddersfield,0,3,2020,0.8,3.2
+2020-07-02,Hull City,Middlesbrough,2,1,2020,0.8,1.6
+2020-07-04,Derby County,Nott'ham Forest,1,1,2020,1.5,0.5
+2020-07-04,Stoke City,Barnsley,4,0,2020,1.7,0.2
+2020-07-04,Brentford,Wigan Athletic,3,0,2020,1.8,0.2
+2020-07-04,Fulham,Birmingham City,1,0,2020,1.4,0.3
+2020-07-07,Nott'ham Forest,Fulham,0,1,2020,0.4,0.3
+2020-07-07,Reading,Huddersfield,0,0,2020,0.7,0.6
+2020-07-08,Millwall,Middlesbrough,0,2,2020,0.6,1.7
+2020-07-08,Bristol City,Hull City,2,1,2020,1.3,1.3
+2020-07-08,Birmingham City,Swansea City,1,3,2020,1.6,1.1
+2020-07-09,Leeds United,Stoke City,5,0,2020,3.7,0.2
+2020-07-11,Derby County,Brentford,1,3,2020,0.9,1.5
+2020-07-11,Middlesbrough,Bristol City,1,3,2020,1.5,2.1
+2020-07-11,Barnsley,Wigan Athletic,0,0,2020,1.2,0.6
+2020-07-11,Hull City,Millwall,0,1,2020,1.3,1.0
+2020-07-12,Swansea City,Leeds United,0,1,2020,0.3,1.1
+2020-07-12,Stoke City,Birmingham City,2,0,2020,1.3,0.8
+2020-07-14,Reading,Middlesbrough,1,2,2020,1.4,1.4
+2020-07-14,Wigan Athletic,Hull City,8,0,2020,2.0,0.7
+2020-07-15,Bristol City,Stoke City,1,1,2020,0.4,1.2
+2020-07-15,Nott'ham Forest,Swansea City,2,2,2020,0.4,1.2
+2020-07-16,Leeds United,Barnsley,1,0,2020,1.3,1.1
+2020-07-18,Stoke City,Brentford,1,0,2020,0.9,1.6
+2020-07-18,Swansea City,Bristol City,1,0,2020,1.6,1.8
+2020-07-19,Derby County,Leeds United,1,3,2020,0.8,1.8
+2020-07-19,Barnsley,Nott'ham Forest,1,0,2020,2.5,0.7
+2020-07-22,Birmingham City,Derby County,1,3,2020,0.7,1.1
+2020-07-22,Wigan Athletic,Fulham,1,1,2020,1.5,1.1
+2020-07-22,Brentford,Barnsley,1,2,2020,1.0,1.3
+2020-07-22,Millwall,Huddersfield,4,1,2020,1.7,0.9
+2020-07-22,Reading,Swansea City,1,4,2020,1.9,2.7
+2020-07-22,Nott'ham Forest,Stoke City,1,4,2020,2.7,2.2
+2020-09-11,Watford,Middlesbrough,1,0,2021,0.8,1.1
+2020-09-12,Birmingham City,Brentford,1,0,2021,1.0,2.4
+2020-09-12,Millwall,Stoke City,0,0,2021,0.5,0.8
+2020-09-12,Huddersfield,Norwich City,0,1,2021,0.3,1.4
+2020-09-12,Derby County,Reading,0,2,2021,0.3,1.1
+2020-09-19,Brentford,Huddersfield,3,0,2021,2.7,0.9
+2020-09-19,Middlesbrough,Bournemouth,1,1,2021,1.1,0.9
+2020-09-19,Reading,Barnsley,2,0,2021,0.8,0.7
+2020-09-19,Swansea City,Birmingham City,0,0,2021,0.6,0.5
+2020-09-20,Stoke City,Bristol City,0,2,2021,0.3,1.9
+2020-09-25,Huddersfield,Nott'ham Forest,1,0,2021,2.7,0.8
+2020-09-26,Wycombe,Swansea City,0,2,2021,0.3,3.4
+2020-09-26,Millwall,Brentford,1,1,2021,0.6,1.2
+2020-09-27,Bournemouth,Norwich City,1,0,2021,0.9,0.7
+2020-10-03,Norwich City,Derby County,0,1,2021,2.0,0.4
+2020-10-03,Reading,Watford,1,0,2021,0.4,0.6
+2020-10-03,Middlesbrough,Barnsley,2,1,2021,1.5,1.9
+2020-10-03,Swansea City,Millwall,2,1,2021,1.5,0.6
+2020-10-03,Nott'ham Forest,Bristol City,1,2,2021,1.6,0.5
+2020-10-04,Stoke City,Birmingham City,1,1,2021,1.5,0.2
+2020-10-16,Derby County,Watford,0,1,2021,0.6,0.4
+2020-10-17,Wycombe,Millwall,1,2,2021,1.5,2.5
+2020-10-17,Swansea City,Huddersfield,1,2,2021,3.0,1.4
+2020-10-17,Middlesbrough,Reading,0,0,2021,0.3,0.4
+2020-10-17,Barnsley,Bristol City,2,2,2021,1.8,1.8
+2020-10-20,Huddersfield,Derby County,1,0,2021,2.0,0.8
+2020-10-20,Bristol City,Middlesbrough,0,1,2021,0.3,1.6
+2020-10-20,Norwich City,Birmingham City,1,0,2021,1.4,0.3
+2020-10-20,Reading,Wycombe,1,0,2021,0.7,0.4
+2020-10-21,Stoke City,Barnsley,2,2,2021,1.4,1.4
+2020-10-23,Nott'ham Forest,Derby County,1,1,2021,1.1,0.8
+2020-10-24,Watford,Bournemouth,1,1,2021,1.1,1.4
+2020-10-24,Millwall,Barnsley,1,1,2021,1.2,0.3
+2020-10-24,Stoke City,Brentford,3,2,2021,1.0,1.0
+2020-10-24,Norwich City,Wycombe,2,1,2021,1.9,0.9
+2020-10-24,Bristol City,Swansea City,1,1,2021,1.4,0.7
+2020-10-27,Wycombe,Watford,1,1,2021,1.8,0.9
+2020-10-27,Brentford,Norwich City,1,1,2021,2.0,0.9
+2020-10-27,Swansea City,Stoke City,2,0,2021,1.7,0.3
+2020-10-28,Birmingham City,Huddersfield,2,1,2021,1.3,0.6
+2020-10-28,Bournemouth,Bristol City,1,0,2021,1.5,0.8
+2020-10-31,Bristol City,Norwich City,1,3,2021,1.7,2.1
+2020-10-31,Middlesbrough,Nott'ham Forest,1,0,2021,1.7,0.3
+2020-10-31,Bournemouth,Derby County,1,1,2021,0.8,0.5
+2020-10-31,Millwall,Huddersfield,0,3,2021,0.5,1.1
+2020-10-31,Barnsley,Watford,1,0,2021,0.3,1.0
+2020-11-03,Huddersfield,Bristol City,1,2,2021,0.8,1.7
+2020-11-03,Norwich City,Millwall,0,0,2021,1.7,0.2
+2020-11-03,Brentford,Swansea City,1,1,2021,1.5,1.1
+2020-11-04,Watford,Stoke City,3,2,2021,1.4,1.0
+2020-11-04,Birmingham City,Wycombe,1,2,2021,1.1,1.3
+2020-11-07,Reading,Stoke City,0,3,2021,1.7,1.1
+2020-11-07,Norwich City,Swansea City,1,0,2021,1.5,1.5
+2020-11-07,Derby County,Barnsley,0,2,2021,0.6,1.1
+2020-11-07,Birmingham City,Bournemouth,1,3,2021,1.0,2.3
+2020-11-07,Nott'ham Forest,Wycombe,2,0,2021,1.7,0.7
+2020-11-07,Brentford,Middlesbrough,0,0,2021,0.8,0.6
+2020-11-21,Bournemouth,Reading,4,2,2021,1.4,1.6
+2020-11-21,Barnsley,Nott'ham Forest,2,0,2021,2.1,1.6
+2020-11-21,Wycombe,Brentford,0,0,2021,0.5,0.6
+2020-11-21,Middlesbrough,Norwich City,0,1,2021,1.7,1.5
+2020-11-21,Bristol City,Derby County,1,0,2021,0.5,0.6
+2020-11-21,Stoke City,Huddersfield,4,3,2021,0.9,1.2
+2020-11-24,Stoke City,Norwich City,2,3,2021,1.9,1.2
+2020-11-24,Wycombe,Huddersfield,0,0,2021,0.6,0.7
+2020-11-24,Barnsley,Brentford,0,1,2021,0.1,1.8
+2020-11-24,Bournemouth,Nott'ham Forest,2,0,2021,1.7,1.1
+2020-11-25,Millwall,Reading,1,1,2021,1.4,0.7
+2020-11-25,Middlesbrough,Derby County,3,0,2021,1.9,0.6
+2020-11-25,Bristol City,Watford,0,0,2021,0.8,0.9
+2020-11-28,Reading,Bristol City,3,1,2021,1.9,0.9
+2020-11-28,Huddersfield,Middlesbrough,3,2,2021,1.7,2.1
+2020-11-28,Birmingham City,Millwall,0,0,2021,1.0,0.5
+2020-11-28,Derby County,Wycombe,1,1,2021,2.6,1.3
+2020-11-29,Nott'ham Forest,Swansea City,0,1,2021,1.2,0.9
+2020-12-01,Birmingham City,Barnsley,1,2,2021,0.6,1.5
+2020-12-02,Middlesbrough,Swansea City,2,1,2021,1.3,0.9
+2020-12-02,Nott'ham Forest,Watford,0,0,2021,0.7,0.3
+2020-12-02,Wycombe,Stoke City,0,1,2021,0.4,1.5
+2020-12-04,Barnsley,Bournemouth,0,4,2021,0.5,1.5
+2020-12-05,Reading,Nott'ham Forest,2,0,2021,3.0,0.5
+2020-12-05,Bristol City,Birmingham City,0,1,2021,0.7,0.5
+2020-12-05,Stoke City,Middlesbrough,1,0,2021,1.1,1.0
+2020-12-05,Millwall,Derby County,0,1,2021,1.0,1.0
+2020-12-08,Swansea City,Bournemouth,0,0,2021,0.4,1.1
+2020-12-09,Brentford,Derby County,0,0,2021,1.3,0.2
+2020-12-09,Reading,Birmingham City,1,2,2021,1.9,0.2
+2020-12-09,Norwich City,Nott'ham Forest,2,1,2021,0.9,0.8
+2020-12-09,Barnsley,Wycombe,2,1,2021,1.5,1.0
+2020-12-12,Bournemouth,Huddersfield,5,0,2021,2.8,0.6
+2020-12-12,Nott'ham Forest,Brentford,1,3,2021,0.6,1.0
+2020-12-12,Birmingham City,Watford,0,1,2021,0.5,1.4
+2020-12-12,Derby County,Stoke City,0,0,2021,1.0,0.2
+2020-12-12,Middlesbrough,Millwall,3,0,2021,2.5,0.7
+2020-12-15,Bournemouth,Wycombe,1,0,2021,3.0,0.5
+2020-12-15,Bristol City,Millwall,0,2,2021,0.2,1.5
+2020-12-15,Watford,Brentford,1,1,2021,1.8,1.9
+2020-12-16,Derby County,Swansea City,2,0,2021,1.1,0.2
+2020-12-16,Reading,Norwich City,1,2,2021,0.4,1.5
+2020-12-19,Brentford,Reading,3,1,2021,0.8,0.6
+2020-12-19,Birmingham City,Middlesbrough,1,4,2021,0.6,1.0
+2020-12-19,Swansea City,Barnsley,2,0,2021,0.8,0.6
+2020-12-19,Huddersfield,Watford,2,0,2021,0.8,3.3
+2020-12-19,Millwall,Nott'ham Forest,1,1,2021,1.1,0.6
+2020-12-26,Bristol City,Wycombe,2,1,2021,0.9,0.6
+2020-12-26,Nott'ham Forest,Birmingham City,0,0,2021,1.2,0.4
+2020-12-26,Barnsley,Huddersfield,2,1,2021,2.5,0.9
+2020-12-26,Watford,Norwich City,1,0,2021,2.0,0.6
+2020-12-29,Birmingham City,Derby County,0,4,2021,0.4,3.6
+2020-12-29,Stoke City,Nott'ham Forest,1,1,2021,0.5,0.9
+2020-12-30,Brentford,Bournemouth,2,1,2021,2.1,1.7
+2020-12-30,Swansea City,Reading,0,0,2021,1.3,0.6
+2021-01-02,Norwich City,Barnsley,1,0,2021,1.7,1.1
+2021-01-02,Huddersfield,Reading,1,2,2021,0.9,1.0
+2021-01-02,Wycombe,Middlesbrough,1,3,2021,0.7,3.0
+2021-01-02,Swansea City,Watford,2,1,2021,1.5,1.3
+2021-01-02,Stoke City,Bournemouth,0,1,2021,0.7,1.0
+2021-01-12,Bournemouth,Millwall,1,1,2021,0.8,1.4
+2021-01-16,Middlesbrough,Birmingham City,0,1,2021,1.0,1.0
+2021-01-16,Nott'ham Forest,Millwall,3,1,2021,1.4,0.7
+2021-01-16,Watford,Huddersfield,2,0,2021,1.6,0.2
+2021-01-16,Barnsley,Swansea City,0,2,2021,0.7,0.5
+2021-01-19,Derby County,Bournemouth,1,0,2021,1.4,1.3
+2021-01-19,Watford,Barnsley,1,0,2021,2.2,0.5
+2021-01-20,Norwich City,Bristol City,2,0,2021,2.0,0.1
+2021-01-20,Nott'ham Forest,Middlesbrough,1,2,2021,0.3,1.4
+2021-01-20,Huddersfield,Millwall,0,1,2021,1.7,0.9
+2021-01-22,Stoke City,Watford,1,2,2021,1.4,1.2
+2021-01-26,Millwall,Watford,0,0,2021,0.1,0.8
+2021-01-26,Bristol City,Huddersfield,2,1,2021,1.2,2.6
+2021-01-27,Swansea City,Brentford,1,1,2021,0.1,2.5
+2021-01-29,Reading,Bournemouth,3,1,2021,3.0,1.3
+2021-01-30,Norwich City,Middlesbrough,0,0,2021,0.8,0.6
+2021-01-30,Derby County,Bristol City,1,0,2021,1.3,0.2
+2021-01-30,Nott'ham Forest,Barnsley,0,0,2021,0.4,1.1
+2021-01-30,Huddersfield,Stoke City,1,1,2021,0.9,1.2
+2021-01-30,Brentford,Wycombe,7,2,2021,4.3,1.0
+2021-02-02,Millwall,Norwich City,0,0,2021,1.5,1.0
+2021-02-02,Wycombe,Birmingham City,0,0,2021,0.4,1.4
+2021-02-03,Brentford,Bristol City,3,2,2021,1.8,1.2
+2021-02-05,Swansea City,Norwich City,2,0,2021,0.7,0.7
+2021-02-06,Wycombe,Nott'ham Forest,0,3,2021,0.6,2.1
+2021-02-06,Stoke City,Reading,0,0,2021,0.7,0.5
+2021-02-06,Bournemouth,Birmingham City,3,2,2021,1.3,1.6
+2021-02-06,Middlesbrough,Brentford,1,4,2021,2.0,2.1
+2021-02-10,Reading,Brentford,1,3,2021,1.2,0.8
+2021-02-13,Nott'ham Forest,Bournemouth,0,0,2021,0.4,0.8
+2021-02-13,Watford,Bristol City,6,0,2021,3.8,0.3
+2021-02-13,Huddersfield,Wycombe,2,3,2021,1.1,1.9
+2021-02-13,Derby County,Middlesbrough,2,1,2021,1.0,0.4
+2021-02-13,Reading,Millwall,1,2,2021,1.5,1.5
+2021-02-13,Norwich City,Stoke City,4,1,2021,2.9,1.1
+2021-02-14,Brentford,Barnsley,0,2,2021,0.7,1.9
+2021-02-16,Middlesbrough,Huddersfield,2,1,2021,1.2,1.3
+2021-02-16,Wycombe,Derby County,1,2,2021,1.6,1.1
+2021-02-16,Bristol City,Reading,0,2,2021,0.2,1.4
+2021-02-17,Millwall,Birmingham City,2,0,2021,1.5,0.5
+2021-02-17,Swansea City,Nott'ham Forest,1,0,2021,0.2,0.5
+2021-02-19,Watford,Derby County,2,1,2021,0.9,0.6
+2021-02-20,Bristol City,Barnsley,0,1,2021,0.0,2.0
+2021-02-20,Huddersfield,Swansea City,4,1,2021,1.1,0.4
+2021-02-20,Reading,Middlesbrough,0,2,2021,0.7,0.9
+2021-02-20,Millwall,Wycombe,0,0,2021,0.7,0.6
+2021-02-23,Middlesbrough,Bristol City,1,3,2021,1.7,1.5
+2021-02-23,Birmingham City,Norwich City,1,3,2021,1.6,2.3
+2021-02-23,Derby County,Huddersfield,2,0,2021,1.5,0.5
+2021-02-23,Wycombe,Reading,1,0,2021,1.5,2.1
+2021-02-24,Barnsley,Stoke City,2,0,2021,0.9,0.7
+2021-02-26,Derby County,Nott'ham Forest,1,1,2021,1.2,0.8
+2021-02-27,Bournemouth,Watford,1,0,2021,0.8,1.2
+2021-02-27,Brentford,Stoke City,2,1,2021,0.8,1.3
+2021-02-27,Swansea City,Bristol City,1,3,2021,3.3,1.4
+2021-02-27,Barnsley,Millwall,2,1,2021,1.7,0.6
+2021-02-28,Wycombe,Norwich City,0,2,2021,0.5,2.8
+2021-03-02,Huddersfield,Birmingham City,1,1,2021,0.3,2.0
+2021-03-03,Norwich City,Brentford,1,0,2021,1.6,0.9
+2021-03-03,Watford,Wycombe,2,0,2021,1.7,0.3
+2021-03-03,Bristol City,Bournemouth,1,2,2021,0.5,1.2
+2021-03-03,Stoke City,Swansea City,1,2,2021,1.4,1.5
+2021-03-06,Watford,Nott'ham Forest,1,0,2021,1.3,0.4
+2021-03-06,Barnsley,Birmingham City,1,0,2021,0.5,0.1
+2021-03-06,Stoke City,Wycombe,2,0,2021,1.6,0.8
+2021-03-06,Swansea City,Middlesbrough,2,1,2021,1.0,1.0
+2021-03-10,Barnsley,Derby County,0,0,2021,1.0,0.7
+2021-03-13,Bournemouth,Barnsley,2,3,2021,1.4,1.4
+2021-03-13,Birmingham City,Bristol City,0,3,2021,0.8,1.3
+2021-03-13,Derby County,Millwall,0,1,2021,1.3,0.1
+2021-03-13,Middlesbrough,Stoke City,3,0,2021,1.5,1.3
+2021-03-13,Nott'ham Forest,Reading,1,1,2021,0.6,2.0
+2021-03-16,Derby County,Brentford,2,2,2021,1.7,1.4
+2021-03-16,Bournemouth,Swansea City,3,0,2021,1.8,0.3
+2021-03-17,Nott'ham Forest,Norwich City,0,2,2021,0.6,1.5
+2021-03-17,Wycombe,Barnsley,1,3,2021,1.2,2.4
+2021-03-17,Birmingham City,Reading,2,1,2021,0.9,0.6
+2021-03-20,Brentford,Nott'ham Forest,1,1,2021,3.1,0.6
+2021-03-20,Stoke City,Derby County,1,0,2021,1.3,0.2
+2021-03-20,Millwall,Middlesbrough,1,0,2021,0.7,0.6
+2021-03-20,Watford,Birmingham City,3,0,2021,2.7,1.3
+2021-04-02,Bristol City,Stoke City,0,2,2021,0.7,1.0
+2021-04-02,Bournemouth,Middlesbrough,3,1,2021,0.8,0.4
+2021-04-02,Barnsley,Reading,1,1,2021,1.5,0.8
+2021-04-02,Birmingham City,Swansea City,1,0,2021,2.0,0.3
+2021-04-03,Huddersfield,Brentford,1,1,2021,0.3,1.3
+2021-04-05,Middlesbrough,Watford,1,1,2021,0.5,0.6
+2021-04-05,Stoke City,Millwall,1,2,2021,0.8,1.1
+2021-04-05,Reading,Derby County,3,1,2021,1.5,0.6
+2021-04-06,Brentford,Birmingham City,0,0,2021,0.9,0.7
+2021-04-06,Norwich City,Huddersfield,7,0,2021,4.3,0.3
+2021-04-09,Watford,Reading,2,0,2021,0.7,1.9
+2021-04-10,Millwall,Swansea City,0,3,2021,0.6,0.8
+2021-04-10,Birmingham City,Stoke City,2,0,2021,1.2,0.3
+2021-04-10,Barnsley,Middlesbrough,2,0,2021,1.1,0.4
+2021-04-10,Bristol City,Nott'ham Forest,0,0,2021,0.3,0.8
+2021-04-10,Derby County,Norwich City,0,1,2021,1.3,0.9
+2021-04-13,Huddersfield,Bournemouth,1,2,2021,0.4,1.7
+2021-04-17,Brentford,Millwall,0,0,2021,0.9,0.4
+2021-04-17,Swansea City,Wycombe,2,2,2021,2.6,1.4
+2021-04-17,Nott'ham Forest,Huddersfield,0,2,2021,0.7,1.3
+2021-04-17,Norwich City,Bournemouth,1,3,2021,0.8,1.6
+2021-04-20,Norwich City,Watford,0,1,2021,0.8,1.8
+2021-04-21,Millwall,Bournemouth,1,4,2021,1.5,2.4
+2021-04-21,Wycombe,Bristol City,2,1,2021,2.4,0.5
+2021-04-21,Huddersfield,Barnsley,0,1,2021,0.3,2.1
+2021-04-21,Birmingham City,Nott'ham Forest,1,1,2021,1.9,1.6
+2021-04-24,Bournemouth,Brentford,0,1,2021,0.5,2.8
+2021-04-24,Watford,Millwall,1,0,2021,2.0,0.8
+2021-04-24,Derby County,Birmingham City,1,2,2021,1.0,1.8
+2021-04-24,Nott'ham Forest,Stoke City,1,1,2021,0.9,0.5
+2021-04-25,Reading,Swansea City,2,2,2021,1.0,2.5
+2021-05-01,Brentford,Watford,2,0,2021,1.8,0.6
+2021-05-01,Norwich City,Reading,4,1,2021,2.9,0.4
+2021-05-01,Millwall,Bristol City,4,1,2021,2.7,0.9
+2021-05-01,Wycombe,Bournemouth,1,0,2021,0.6,2.3
+2021-05-01,Swansea City,Derby County,2,1,2021,0.6,0.9
+2021-05-08,Watford,Swansea City,2,0,2021,1.3,0.8
+2021-05-08,Bournemouth,Stoke City,0,2,2021,0.8,1.0
+2021-05-08,Reading,Huddersfield,2,2,2021,1.4,0.8
+2021-05-08,Middlesbrough,Wycombe,0,3,2021,0.2,1.9
+2021-05-08,Barnsley,Norwich City,2,2,2021,1.3,1.3
+2021-05-08,Bristol City,Brentford,1,3,2021,0.5,2.2
+2021-08-07,Bristol City,Blackpool,1,1,2022,1.2,0.5
+2021-08-07,Derby County,Huddersfield,1,1,2022,1.3,2.0
+2021-08-07,Stoke City,Reading,3,2,2022,2.0,1.0
+2021-08-08,Fulham,Middlesbrough,1,1,2022,1.5,0.5
+2021-08-14,Huddersfield,Fulham,1,5,2022,0.6,2.2
+2021-08-14,Nott'ham Forest,Bournemouth,1,2,2022,0.8,0.6
+2021-08-14,Birmingham City,Stoke City,0,0,2022,0.7,0.5
+2021-08-14,Middlesbrough,Bristol City,2,1,2022,2.0,1.2
+2021-08-17,Millwall,Fulham,1,2,2022,0.6,2.7
+2021-08-17,Swansea City,Stoke City,1,3,2022,0.6,1.7
+2021-08-17,Reading,Bristol City,2,3,2022,0.9,1.6
+2021-08-18,Hull City,Derby County,0,1,2022,0.6,1.4
+2021-08-18,Birmingham City,Bournemouth,0,2,2022,0.6,0.6
+2021-08-20,Bristol City,Swansea City,0,1,2022,1.8,0.8
+2021-08-21,Fulham,Hull City,2,0,2022,1.4,0.5
+2021-08-21,Derby County,Middlesbrough,0,0,2022,0.6,0.9
+2021-08-21,Stoke City,Nott'ham Forest,1,0,2022,1.0,0.1
+2021-08-21,Bournemouth,Blackpool,2,2,2022,1.4,2.0
+2021-08-28,Derby County,Nott'ham Forest,1,1,2022,1.2,0.7
+2021-08-28,Huddersfield,Reading,4,0,2022,2.6,0.6
+2021-08-28,Fulham,Stoke City,3,0,2022,4.7,1.0
+2021-08-28,Barnsley,Birmingham City,1,1,2022,0.3,2.5
+2021-08-28,Millwall,Blackpool,2,1,2022,1.7,1.2
+2021-08-28,Hull City,Bournemouth,0,0,2022,0.3,1.7
+2021-09-10,Birmingham City,Derby County,2,0,2022,2.0,0.5
+2021-09-11,Bournemouth,Barnsley,3,0,2022,2.2,0.1
+2021-09-11,Blackpool,Fulham,1,0,2022,0.5,1.4
+2021-09-11,Stoke City,Huddersfield,2,1,2022,0.8,1.3
+2021-09-11,Swansea City,Hull City,0,0,2022,1.0,0.1
+2021-09-14,Blackpool,Huddersfield,0,3,2022,1.0,0.8
+2021-09-15,Birmingham City,Fulham,1,4,2022,1.8,2.9
+2021-09-15,Stoke City,Barnsley,1,1,2022,2.4,0.8
+2021-09-15,Swansea City,Millwall,0,0,2022,1.3,1.0
+2021-09-15,Nott'ham Forest,Middlesbrough,0,2,2022,0.9,2.0
+2021-09-18,Fulham,Reading,1,2,2022,3.0,1.3
+2021-09-18,Derby County,Stoke City,2,1,2022,2.1,1.2
+2021-09-18,Huddersfield,Nott'ham Forest,0,2,2022,0.8,0.6
+2021-09-18,Middlesbrough,Blackpool,1,2,2022,1.2,1.5
+2021-09-25,Reading,Middlesbrough,1,0,2022,1.6,1.0
+2021-09-25,Blackpool,Barnsley,1,0,2022,1.5,1.1
+2021-09-25,Nott'ham Forest,Millwall,1,1,2022,0.7,1.1
+2021-09-25,Swansea City,Huddersfield,1,0,2022,1.0,0.3
+2021-09-25,Bristol City,Fulham,1,1,2022,1.3,2.8
+2021-09-25,Stoke City,Hull City,2,0,2022,1.0,1.0
+2021-09-28,Hull City,Blackpool,1,1,2022,1.4,0.8
+2021-09-29,Fulham,Swansea City,3,1,2022,1.2,1.1
+2021-09-29,Barnsley,Nott'ham Forest,1,3,2022,1.2,2.7
+2021-09-29,Derby County,Reading,1,0,2022,1.3,1.0
+2021-09-29,Millwall,Bristol City,1,0,2022,1.6,0.9
+2021-10-02,Derby County,Swansea City,0,0,2022,0.5,1.1
+2021-10-02,Hull City,Middlesbrough,2,0,2022,0.9,1.5
+2021-10-02,Birmingham City,Nott'ham Forest,0,3,2022,2.1,1.1
+2021-10-02,Barnsley,Millwall,0,1,2022,1.0,1.9
+2021-10-16,Reading,Barnsley,1,0,2022,1.1,1.2
+2021-10-16,Huddersfield,Hull City,2,0,2022,1.2,0.5
+2021-10-16,Nott'ham Forest,Blackpool,2,1,2022,2.1,1.0
+2021-10-16,Bristol City,Bournemouth,0,2,2022,1.0,2.5
+2021-10-19,Stoke City,Bournemouth,0,1,2022,1.7,1.2
+2021-10-19,Bristol City,Nott'ham Forest,1,2,2022,2.2,2.6
+2021-10-20,Middlesbrough,Barnsley,2,0,2022,2.6,0.9
+2021-10-20,Huddersfield,Birmingham City,0,0,2022,0.9,0.5
+2021-10-20,Reading,Blackpool,2,3,2022,1.1,2.5
+2021-10-23,Birmingham City,Swansea City,2,1,2022,1.8,1.6
+2021-10-23,Bournemouth,Huddersfield,3,0,2022,2.6,0.3
+2021-10-23,Millwall,Stoke City,2,1,2022,2.0,1.6
+2021-10-24,Nott'ham Forest,Fulham,0,4,2022,0.6,1.8
+2021-10-30,Middlesbrough,Birmingham City,0,2,2022,0.8,1.0
+2021-10-30,Bristol City,Barnsley,2,1,2022,1.3,2.7
+2021-10-30,Huddersfield,Millwall,1,0,2022,1.1,0.3
+2021-10-30,Reading,Bournemouth,0,2,2022,1.0,1.0
+2021-11-02,Millwall,Reading,1,0,2022,2.2,0.6
+2021-11-02,Birmingham City,Bristol City,3,0,2022,1.3,0.8
+2021-11-03,Barnsley,Derby County,2,1,2022,1.0,1.4
+2021-11-03,Blackpool,Stoke City,0,1,2022,0.8,1.7
+2021-11-06,Birmingham City,Reading,1,2,2022,1.4,1.3
+2021-11-06,Bournemouth,Swansea City,4,0,2022,3.2,0.2
+2021-11-06,Millwall,Derby County,1,1,2022,1.4,1.0
+2021-11-06,Barnsley,Hull City,0,2,2022,1.2,2.1
+2021-11-20,Swansea City,Blackpool,1,1,2022,0.3,0.5
+2021-11-20,Hull City,Birmingham City,2,0,2022,2.4,0.6
+2021-11-20,Middlesbrough,Millwall,1,1,2022,1.4,0.4
+2021-11-20,Fulham,Barnsley,4,1,2022,2.9,1.2
+2021-11-20,Reading,Nott'ham Forest,1,1,2022,1.1,1.2
+2021-11-21,Derby County,Bournemouth,3,2,2022,1.9,1.7
+2021-11-24,Millwall,Bournemouth,1,1,2022,0.7,1.1
+2021-11-24,Bristol City,Stoke City,1,0,2022,0.7,1.5
+2021-11-24,Barnsley,Swansea City,0,2,2022,0.2,1.1
+2021-11-24,Fulham,Derby County,0,0,2022,2.2,0.4
+2021-11-27,Huddersfield,Middlesbrough,1,2,2022,0.4,1.3
+2021-11-27,Swansea City,Reading,2,3,2022,1.6,1.2
+2021-11-27,Hull City,Millwall,2,1,2022,1.6,1.4
+2021-11-27,Birmingham City,Blackpool,1,0,2022,1.3,0.5
+2021-12-03,Fulham,Bournemouth,1,1,2022,3.0,0.9
+2021-12-04,Bristol City,Derby County,1,0,2022,1.3,0.6
+2021-12-04,Reading,Hull City,1,1,2022,1.4,1.2
+2021-12-04,Middlesbrough,Swansea City,1,0,2022,1.6,1.4
+2021-12-04,Millwall,Birmingham City,3,1,2022,1.8,1.5
+2021-12-04,Barnsley,Huddersfield,1,1,2022,1.1,1.7
+2021-12-11,Stoke City,Middlesbrough,0,0,2022,0.4,0.4
+2021-12-11,Hull City,Bristol City,2,2,2022,1.5,0.9
+2021-12-11,Derby County,Blackpool,1,0,2022,1.5,0.4
+2021-12-11,Swansea City,Nott'ham Forest,1,4,2022,1.1,1.6
+2021-12-18,Middlesbrough,Bournemouth,1,0,2022,2.9,1.3
+2021-12-18,Bristol City,Huddersfield,2,3,2022,1.9,2.2
+2021-12-18,Nott'ham Forest,Hull City,2,1,2022,1.7,0.7
+2021-12-26,Huddersfield,Blackpool,3,2,2022,1.3,1.2
+2021-12-26,Middlesbrough,Nott'ham Forest,2,0,2022,2.1,0.7
+2021-12-29,Blackpool,Middlesbrough,1,2,2022,1.5,2.2
+2021-12-30,Stoke City,Derby County,1,2,2022,0.4,1.1
+2021-12-30,Nott'ham Forest,Huddersfield,0,1,2022,2.0,0.8
+2022-01-01,Blackpool,Hull City,1,0,2022,1.4,1.8
+2022-01-02,Bristol City,Millwall,3,2,2022,1.7,1.7
+2022-01-03,Reading,Derby County,2,2,2022,0.6,0.9
+2022-01-11,Reading,Fulham,0,7,2022,0.3,4.7
+2022-01-15,Huddersfield,Swansea City,1,1,2022,2.1,1.1
+2022-01-15,Middlesbrough,Reading,2,1,2022,2.2,0.8
+2022-01-15,Millwall,Nott'ham Forest,0,1,2022,1.5,3.2
+2022-01-15,Fulham,Bristol City,6,2,2022,2.5,0.9
+2022-01-16,Hull City,Stoke City,0,2,2022,0.4,2.3
+2022-01-18,Fulham,Birmingham City,6,2,2022,1.8,0.8
+2022-01-22,Nott'ham Forest,Derby County,2,1,2022,1.9,1.3
+2022-01-22,Blackpool,Millwall,1,0,2022,1.9,0.5
+2022-01-22,Birmingham City,Barnsley,2,1,2022,2.0,0.7
+2022-01-22,Bournemouth,Hull City,0,1,2022,1.7,0.5
+2022-01-22,Stoke City,Fulham,2,3,2022,0.6,1.4
+2022-01-22,Reading,Huddersfield,3,4,2022,1.8,1.6
+2022-01-25,Nott'ham Forest,Barnsley,3,0,2022,3.1,0.6
+2022-01-28,Huddersfield,Stoke City,1,1,2022,1.3,1.0
+2022-01-29,Barnsley,Bournemouth,0,1,2022,1.7,1.8
+2022-01-29,Hull City,Swansea City,2,0,2022,0.8,1.6
+2022-01-29,Fulham,Blackpool,1,1,2022,2.5,0.7
+2022-01-30,Derby County,Birmingham City,2,2,2022,1.9,1.9
+2022-02-02,Huddersfield,Derby County,2,0,2022,1.6,0.0
+2022-02-05,Blackpool,Bristol City,3,1,2022,1.3,1.2
+2022-02-08,Stoke City,Swansea City,3,0,2022,2.7,0.3
+2022-02-08,Fulham,Millwall,3,0,2022,3.2,1.0
+2022-02-08,Derby County,Hull City,3,1,2022,1.1,0.9
+2022-02-09,Bournemouth,Birmingham City,3,1,2022,1.3,1.2
+2022-02-09,Bristol City,Reading,2,1,2022,1.3,2.4
+2022-02-12,Blackpool,Bournemouth,1,2,2022,1.1,1.9
+2022-02-12,Hull City,Fulham,0,1,2022,0.3,1.3
+2022-02-12,Nott'ham Forest,Stoke City,2,2,2022,1.6,2.8
+2022-02-12,Middlesbrough,Derby County,4,1,2022,2.5,0.6
+2022-02-13,Swansea City,Bristol City,3,1,2022,2.9,1.3
+2022-02-19,Fulham,Huddersfield,1,2,2022,1.3,1.1
+2022-02-19,Bristol City,Middlesbrough,2,1,2022,0.9,2.2
+2022-02-19,Stoke City,Birmingham City,2,2,2022,1.0,0.9
+2022-02-22,Hull City,Barnsley,0,2,2022,1.0,0.7
+2022-02-22,Reading,Birmingham City,2,1,2022,1.7,1.2
+2022-02-23,Derby County,Millwall,1,2,2022,0.9,1.1
+2022-02-26,Nott'ham Forest,Bristol City,2,0,2022,1.5,0.4
+2022-02-26,Blackpool,Reading,4,1,2022,1.9,1.4
+2022-02-26,Bournemouth,Stoke City,2,1,2022,2.7,0.7
+2022-02-26,Barnsley,Middlesbrough,3,2,2022,1.7,2.8
+2022-02-26,Birmingham City,Huddersfield,0,2,2022,0.4,1.6
+2022-03-05,Reading,Millwall,0,1,2022,0.7,0.5
+2022-03-05,Derby County,Barnsley,2,0,2022,1.2,1.0
+2022-03-05,Stoke City,Blackpool,0,1,2022,1.1,1.3
+2022-03-05,Bristol City,Birmingham City,1,2,2022,1.4,0.6
+2022-03-08,Barnsley,Stoke City,1,1,2022,0.4,0.9
+2022-03-08,Swansea City,Fulham,1,5,2022,0.3,1.7
+2022-03-12,Barnsley,Fulham,1,1,2022,1.4,1.7
+2022-03-12,Birmingham City,Hull City,0,0,2022,0.9,0.8
+2022-03-12,Millwall,Middlesbrough,0,0,2022,0.4,0.7
+2022-03-12,Bournemouth,Derby County,2,0,2022,1.7,0.7
+2022-03-12,Blackpool,Swansea City,1,0,2022,1.4,0.5
+2022-03-12,Nott'ham Forest,Reading,4,0,2022,0.9,0.8
+2022-03-15,Barnsley,Bristol City,2,0,2022,1.1,1.4
+2022-03-15,Birmingham City,Middlesbrough,0,2,2022,1.0,1.9
+2022-03-15,Bournemouth,Reading,1,1,2022,0.9,0.5
+2022-03-16,Millwall,Huddersfield,2,0,2022,2.2,1.0
+2022-03-19,Stoke City,Millwall,2,0,2022,1.4,1.3
+2022-03-19,Huddersfield,Bournemouth,0,3,2022,0.5,1.7
+2022-03-19,Swansea City,Birmingham City,0,0,2022,0.6,2.7
+2022-04-01,Hull City,Huddersfield,0,1,2022,0.6,2.7
+2022-04-02,Blackpool,Nott'ham Forest,1,4,2022,1.6,1.7
+2022-04-02,Barnsley,Reading,1,1,2022,0.4,1.1
+2022-04-02,Bournemouth,Bristol City,3,2,2022,3.2,1.5
+2022-04-05,Millwall,Swansea City,0,1,2022,1.3,1.4
+2022-04-05,Reading,Stoke City,2,1,2022,1.7,1.0
+2022-04-06,Middlesbrough,Fulham,0,1,2022,1.3,1.1
+2022-04-09,Nott'ham Forest,Birmingham City,2,0,2022,1.3,1.0
+2022-04-09,Swansea City,Derby County,2,1,2022,0.9,1.4
+2022-04-09,Middlesbrough,Hull City,0,1,2022,0.6,0.4
+2022-04-09,Millwall,Barnsley,4,1,2022,2.3,0.9
+2022-04-15,Swansea City,Barnsley,1,1,2022,1.5,1.6
+2022-04-15,Bournemouth,Middlesbrough,0,0,2022,0.8,0.3
+2022-04-15,Stoke City,Bristol City,0,1,2022,1.4,0.8
+2022-04-15,Derby County,Fulham,2,1,2022,0.6,2.5
+2022-04-18,Middlesbrough,Huddersfield,0,2,2022,1.1,2.1
+2022-04-18,Blackpool,Birmingham City,6,1,2022,2.6,1.2
+2022-04-18,Reading,Swansea City,4,4,2022,2.7,1.6
+2022-04-18,Millwall,Hull City,2,1,2022,1.9,0.9
+2022-04-22,Huddersfield,Barnsley,2,1,2022,1.6,0.6
+2022-04-23,Hull City,Reading,3,0,2022,1.5,1.6
+2022-04-23,Swansea City,Middlesbrough,1,1,2022,1.5,1.6
+2022-04-23,Bournemouth,Fulham,1,1,2022,1.2,0.6
+2022-04-23,Birmingham City,Millwall,2,2,2022,2.3,2.1
+2022-04-23,Derby County,Bristol City,1,3,2022,1.4,2.2
+2022-04-26,Barnsley,Blackpool,0,2,2022,0.4,1.1
+2022-04-26,Swansea City,Bournemouth,3,3,2022,0.6,3.8
+2022-04-26,Fulham,Nott'ham Forest,0,1,2022,2.2,1.1
+2022-04-30,Nott'ham Forest,Swansea City,5,1,2022,4.1,1.1
+2022-04-30,Middlesbrough,Stoke City,3,1,2022,1.3,0.9
+2022-04-30,Bristol City,Hull City,5,0,2022,2.2,0.5
+2022-04-30,Blackpool,Derby County,0,2,2022,2.3,1.3
+2022-05-03,Bournemouth,Nott'ham Forest,1,0,2022,0.5,1.2
+2022-05-07,Hull City,Nott'ham Forest,1,1,2022,1.4,2.9
+2022-05-07,Huddersfield,Bristol City,2,0,2022,2.1,0.8
+2022-05-07,Bournemouth,Millwall,1,0,2022,2.6,0.5
+2022-07-29,Huddersfield,Burnley,0,1,2022,0.1,1.1
+2022-07-30,Millwall,Stoke City,2,0,2022,0.8,0.2
+2022-07-30,Hull City,Bristol City,2,1,2022,1.5,1.0
+2022-07-30,Blackpool,Reading,1,0,2022,0.7,1.3
+2022-08-05,Birmingham City,Huddersfield,2,1,2023,1.2,0.9
+2022-08-06,Norwich City,Wigan Athletic,1,1,2023,1.2,0.6
+2022-08-06,Bristol City,Sunderland,2,3,2023,1.9,1.2
+2022-08-06,Stoke City,Blackpool,2,0,2023,1.9,1.1
+2022-08-12,Watford,Burnley,1,0,2023,0.3,0.5
+2022-08-13,Hull City,Norwich City,2,1,2023,1.1,1.5
+2022-08-13,Huddersfield,Stoke City,3,1,2023,1.7,2.2
+2022-08-13,Blackpool,Swansea City,0,1,2023,1.2,1.5
+2022-08-13,Wigan Athletic,Bristol City,1,1,2023,1.8,1.0
+2022-08-16,Burnley,Hull City,1,1,2023,2.3,0.9
+2022-08-16,Swansea City,Millwall,2,2,2023,1.5,1.5
+2022-08-16,Norwich City,Huddersfield,2,1,2023,1.5,1.0
+2022-08-16,Birmingham City,Watford,1,1,2023,0.5,0.9
+2022-08-17,Stoke City,Middlesbrough,2,2,2023,0.9,1.9
+2022-08-19,Norwich City,Millwall,2,0,2023,1.2,1.0
+2022-08-20,Stoke City,Sunderland,0,1,2023,0.9,1.0
+2022-08-20,Birmingham City,Wigan Athletic,0,1,2023,0.9,0.4
+2022-08-20,Reading,Middlesbrough,1,0,2023,0.5,1.3
+2022-08-20,Burnley,Blackpool,3,3,2023,1.1,2.2
+2022-08-27,Sunderland,Norwich City,0,1,2023,1.8,1.8
+2022-08-27,Blackpool,Bristol City,3,3,2023,1.7,2.0
+2022-08-27,Millwall,Reading,0,1,2023,0.7,1.3
+2022-08-27,Middlesbrough,Swansea City,2,1,2023,0.9,1.2
+2022-08-27,Wigan Athletic,Burnley,1,5,2023,1.8,0.9
+2022-08-30,Birmingham City,Norwich City,1,2,2023,0.7,1.5
+2022-08-30,Burnley,Millwall,2,0,2023,2.6,1.3
+2022-08-30,Watford,Middlesbrough,2,1,2023,1.2,1.4
+2022-08-31,Bristol City,Huddersfield,2,0,2023,1.2,1.2
+2022-08-31,Stoke City,Swansea City,1,1,2023,2.2,1.0
+2022-09-04,Reading,Stoke City,2,1,2023,2.7,0.7
+2022-09-04,Huddersfield,Blackpool,0,1,2023,1.8,0.7
+2022-09-05,Middlesbrough,Sunderland,1,0,2023,1.4,0.5
+2022-09-13,Huddersfield,Wigan Athletic,1,2,2023,1.9,1.8
+2022-09-13,Hull City,Stoke City,0,3,2023,0.5,1.4
+2022-09-14,Norwich City,Bristol City,3,2,2023,1.7,1.5
+2022-09-14,Reading,Sunderland,0,3,2023,0.3,1.0
+2022-09-17,Swansea City,Hull City,3,0,2023,2.4,0.3
+2022-09-17,Burnley,Bristol City,2,1,2023,1.1,1.1
+2022-09-17,Watford,Sunderland,2,2,2023,1.2,0.9
+2022-09-17,Wigan Athletic,Reading,0,1,2023,0.6,1.2
+2022-09-17,Millwall,Blackpool,2,1,2023,1.2,0.8
+2022-10-01,Reading,Huddersfield,3,1,2023,1.7,0.7
+2022-10-01,Blackpool,Norwich City,0,1,2023,1.3,1.7
+2022-10-02,Stoke City,Watford,0,4,2023,1.1,2.8
+2022-10-04,Sunderland,Blackpool,0,0,2023,0.9,0.9
+2022-10-04,Reading,Norwich City,1,1,2023,0.4,1.3
+2022-10-05,Middlesbrough,Birmingham City,1,0,2023,1.1,0.8
+2022-10-05,Watford,Swansea City,1,2,2023,1.4,0.6
+2022-10-05,Burnley,Stoke City,1,1,2023,1.1,0.4
+2022-10-05,Hull City,Wigan Athletic,2,1,2023,0.9,1.2
+2022-10-08,Blackpool,Watford,3,1,2023,1.4,0.4
+2022-10-08,Birmingham City,Bristol City,3,0,2023,2.0,0.4
+2022-10-08,Millwall,Middlesbrough,2,0,2023,1.4,0.4
+2022-10-08,Swansea City,Sunderland,2,1,2023,1.0,0.5
+2022-10-09,Huddersfield,Hull City,2,0,2023,1.1,0.7
+2022-10-15,Bristol City,Millwall,1,2,2023,0.6,2.2
+2022-10-15,Sunderland,Wigan Athletic,2,1,2023,1.0,0.8
+2022-10-15,Burnley,Swansea City,4,0,2023,2.0,0.5
+2022-10-15,Watford,Norwich City,2,1,2023,2.2,1.4
+2022-10-16,Hull City,Birmingham City,0,2,2023,0.7,2.0
+2022-10-18,Swansea City,Reading,3,2,2023,0.8,0.7
+2022-10-19,Wigan Athletic,Middlesbrough,1,4,2023,0.9,3.2
+2022-10-19,Blackpool,Hull City,1,3,2023,0.6,1.0
+2022-10-19,Birmingham City,Burnley,1,1,2023,1.0,0.8
+2022-10-19,Millwall,Watford,3,0,2023,1.6,1.2
+2022-10-22,Middlesbrough,Huddersfield,0,0,2023,0.6,0.6
+2022-10-22,Sunderland,Burnley,2,4,2023,0.7,0.7
+2022-10-22,Reading,Bristol City,2,0,2023,1.5,0.2
+2022-10-25,Burnley,Norwich City,1,0,2023,1.6,0.8
+2022-10-29,Bristol City,Swansea City,1,1,2023,0.8,0.9
+2022-10-29,Norwich City,Stoke City,3,1,2023,2.1,1.6
+2022-10-29,Burnley,Reading,2,1,2023,1.2,0.6
+2022-10-29,Wigan Athletic,Watford,0,1,2023,0.8,0.9
+2022-10-29,Huddersfield,Millwall,1,0,2023,1.2,0.9
+2022-11-01,Hull City,Middlesbrough,1,3,2023,0.5,0.9
+2022-11-02,Birmingham City,Millwall,0,0,2023,0.3,0.4
+2022-11-02,Huddersfield,Sunderland,0,2,2023,1.4,1.2
+2022-11-02,Wigan Athletic,Stoke City,0,1,2023,1.0,1.2
+2022-11-05,Stoke City,Birmingham City,1,2,2023,2.0,0.7
+2022-11-05,Millwall,Hull City,0,0,2023,1.9,0.4
+2022-11-05,Middlesbrough,Bristol City,1,1,2023,1.7,1.0
+2022-11-05,Swansea City,Wigan Athletic,2,2,2023,2.0,0.5
+2022-11-08,Birmingham City,Swansea City,2,2,2023,1.6,0.6
+2022-11-08,Blackpool,Middlesbrough,0,3,2023,0.3,3.4
+2022-11-08,Watford,Reading,2,0,2023,2.1,0.3
+2022-11-11,Birmingham City,Sunderland,1,2,2023,1.5,0.6
+2022-11-12,Bristol City,Watford,0,0,2023,1.2,0.1
+2022-11-12,Hull City,Reading,1,2,2023,0.7,0.7
+2022-11-12,Norwich City,Middlesbrough,1,2,2023,1.0,1.0
+2022-11-12,Huddersfield,Swansea City,0,0,2023,1.0,0.9
+2022-11-12,Wigan Athletic,Blackpool,2,1,2023,1.2,0.3
+2022-12-03,Sunderland,Millwall,3,0,2023,1.9,1.0
+2022-12-10,Millwall,Wigan Athletic,1,1,2023,1.0,0.6
+2022-12-10,Swansea City,Norwich City,0,1,2023,1.7,0.7
+2022-12-10,Blackpool,Birmingham City,0,0,2023,0.6,1.4
+2022-12-11,Watford,Hull City,0,0,2023,1.5,0.7
+2022-12-16,Birmingham City,Reading,3,2,2023,2.0,2.0
+2022-12-17,Hull City,Sunderland,1,1,2023,2.2,0.6
+2022-12-17,Bristol City,Stoke City,1,2,2023,1.7,0.6
+2022-12-17,Huddersfield,Watford,0,2,2023,1.0,1.3
+2022-12-17,Burnley,Middlesbrough,3,1,2023,0.9,0.9
+2022-12-26,Watford,Millwall,0,2,2023,0.5,1.4
+2022-12-26,Hull City,Blackpool,1,1,2023,1.4,1.2
+2022-12-26,Middlesbrough,Wigan Athletic,4,1,2023,2.1,1.3
+2022-12-27,Reading,Swansea City,2,1,2023,1.3,2.6
+2022-12-27,Burnley,Birmingham City,3,0,2023,1.5,0.2
+2022-12-29,Wigan Athletic,Sunderland,1,4,2023,0.8,1.9
+2022-12-29,Millwall,Bristol City,0,0,2023,0.6,0.9
+2022-12-30,Stoke City,Burnley,0,1,2023,0.8,0.5
+2022-12-30,Birmingham City,Hull City,0,1,2023,0.6,1.2
+2022-12-30,Swansea City,Watford,4,0,2023,1.5,0.6
+2022-12-30,Norwich City,Reading,1,1,2023,1.0,1.4
+2023-01-01,Blackpool,Sunderland,1,1,2023,0.5,2.7
+2023-01-02,Swansea City,Burnley,1,2,2023,1.0,0.5
+2023-01-02,Norwich City,Watford,0,1,2023,0.7,2.2
+2023-01-02,Wigan Athletic,Hull City,1,4,2023,0.5,2.2
+2023-01-02,Birmingham City,Middlesbrough,1,3,2023,0.9,3.4
+2023-01-14,Hull City,Huddersfield,1,1,2023,1.0,1.5
+2023-01-14,Middlesbrough,Millwall,1,0,2023,0.5,0.6
+2023-01-14,Watford,Blackpool,2,0,2023,1.8,0.4
+2023-01-14,Bristol City,Birmingham City,4,2,2023,2.8,2.7
+2023-01-14,Sunderland,Swansea City,1,3,2023,0.8,1.9
+2023-01-21,Stoke City,Reading,4,0,2023,1.9,0.4
+2023-01-22,Sunderland,Middlesbrough,2,0,2023,3.1,0.6
+2023-01-28,Middlesbrough,Watford,2,0,2023,1.6,1.2
+2023-02-04,Norwich City,Burnley,0,3,2023,0.4,1.2
+2023-02-04,Swansea City,Birmingham City,3,4,2023,2.5,2.2
+2023-02-04,Reading,Watford,2,2,2023,1.9,1.8
+2023-02-04,Millwall,Sunderland,1,1,2023,0.9,0.4
+2023-02-04,Middlesbrough,Blackpool,3,0,2023,1.9,1.5
+2023-02-07,Blackpool,Huddersfield,2,2,2023,1.3,1.3
+2023-02-11,Sunderland,Reading,1,0,2023,1.3,0.5
+2023-02-11,Bristol City,Norwich City,1,0,2023,0.9,0.7
+2023-02-11,Wigan Athletic,Huddersfield,1,0,2023,0.5,0.2
+2023-02-11,Stoke City,Hull City,0,0,2023,0.6,0.8
+2023-02-14,Norwich City,Hull City,3,1,2023,1.8,0.3
+2023-02-14,Burnley,Watford,1,1,2023,2.4,0.4
+2023-02-15,Swansea City,Blackpool,2,1,2023,1.4,0.8
+2023-02-15,Stoke City,Huddersfield,3,0,2023,2.3,0.5
+2023-02-15,Bristol City,Wigan Athletic,1,1,2023,0.7,1.1
+2023-02-18,Blackpool,Stoke City,1,0,2023,0.8,2.3
+2023-02-18,Huddersfield,Birmingham City,2,1,2023,1.2,1.6
+2023-02-18,Wigan Athletic,Norwich City,0,0,2023,1.0,0.4
+2023-02-18,Sunderland,Bristol City,1,1,2023,0.7,1.2
+2023-02-21,Swansea City,Stoke City,1,3,2023,1.0,2.6
+2023-02-21,Norwich City,Birmingham City,3,1,2023,1.4,0.7
+2023-02-21,Millwall,Burnley,1,1,2023,0.8,1.9
+2023-02-25,Bristol City,Hull City,1,0,2023,1.4,0.9
+2023-02-25,Burnley,Huddersfield,4,0,2023,3.5,0.3
+2023-02-25,Reading,Blackpool,3,1,2023,1.4,0.8
+2023-02-25,Stoke City,Millwall,0,1,2023,0.8,0.4
+2023-03-04,Middlesbrough,Reading,5,0,2023,3.6,0.1
+2023-03-04,Wigan Athletic,Birmingham City,1,1,2023,0.5,1.3
+2023-03-04,Sunderland,Stoke City,1,5,2023,0.9,2.6
+2023-03-04,Millwall,Norwich City,2,3,2023,1.9,0.5
+2023-03-04,Blackpool,Burnley,0,0,2023,0.3,0.6
+2023-03-07,Huddersfield,Bristol City,0,0,2023,0.5,1.1
+2023-03-11,Bristol City,Blackpool,2,0,2023,2.2,0.2
+2023-03-11,Swansea City,Middlesbrough,1,3,2023,1.2,2.0
+2023-03-11,Burnley,Wigan Athletic,3,0,2023,3.1,0.5
+2023-03-11,Reading,Millwall,0,1,2023,0.0,1.0
+2023-03-12,Norwich City,Sunderland,0,1,2023,1.1,1.1
+2023-03-14,Millwall,Swansea City,2,1,2023,0.7,1.5
+2023-03-14,Watford,Birmingham City,3,0,2023,1.6,1.4
+2023-03-14,Middlesbrough,Stoke City,1,1,2023,1.5,1.1
+2023-03-15,Huddersfield,Norwich City,1,1,2023,0.5,0.8
+2023-03-15,Hull City,Burnley,1,3,2023,1.4,1.4
+2023-03-18,Millwall,Huddersfield,0,1,2023,1.2,0.3
+2023-03-18,Watford,Wigan Athletic,1,1,2023,1.0,0.3
+2023-03-18,Reading,Hull City,1,1,2023,0.5,0.9
+2023-03-18,Stoke City,Norwich City,0,0,2023,1.3,0.8
+2023-03-19,Swansea City,Bristol City,2,0,2023,1.1,0.4
+2023-03-31,Burnley,Sunderland,0,0,2023,1.2,0.3
+2023-04-01,Bristol City,Reading,1,1,2023,1.1,0.9
+2023-04-01,Huddersfield,Middlesbrough,4,2,2023,2.1,2.3
+2023-04-07,Reading,Birmingham City,1,1,2023,0.5,0.6
+2023-04-07,Stoke City,Bristol City,1,2,2023,0.7,1.3
+2023-04-07,Watford,Huddersfield,2,3,2023,1.1,0.7
+2023-04-07,Sunderland,Hull City,4,4,2023,3.2,1.9
+2023-04-07,Middlesbrough,Burnley,1,2,2023,1.4,1.4
+2023-04-10,Wigan Athletic,Swansea City,0,2,2023,0.9,2.0
+2023-04-10,Birmingham City,Stoke City,0,0,2023,0.7,0.3
+2023-04-10,Hull City,Millwall,1,0,2023,0.9,2.1
+2023-04-10,Bristol City,Middlesbrough,2,2,2023,3.1,1.6
+2023-04-14,Middlesbrough,Norwich City,5,1,2023,2.7,0.8
+2023-04-15,Watford,Bristol City,2,0,2023,0.7,1.1
+2023-04-15,Sunderland,Birmingham City,2,1,2023,1.9,1.2
+2023-04-15,Swansea City,Huddersfield,1,0,2023,1.8,0.7
+2023-04-15,Blackpool,Wigan Athletic,1,0,2023,0.4,1.1
+2023-04-15,Reading,Burnley,0,0,2023,0.3,1.1
+2023-04-18,Sunderland,Huddersfield,1,1,2023,1.7,0.6
+2023-04-18,Stoke City,Wigan Athletic,0,1,2023,0.6,0.7
+2023-04-18,Millwall,Birmingham City,0,1,2023,2.2,0.6
+2023-04-19,Middlesbrough,Hull City,3,1,2023,2.5,0.8
+2023-04-22,Norwich City,Swansea City,0,3,2023,0.7,2.2
+2023-04-22,Hull City,Watford,1,0,2023,0.8,1.0
+2023-04-22,Birmingham City,Blackpool,0,1,2023,1.9,1.7
+2023-04-22,Wigan Athletic,Millwall,2,1,2023,1.8,0.7
+2023-04-28,Blackpool,Millwall,2,3,2023,1.4,2.4
+2023-04-29,Hull City,Swansea City,1,1,2023,0.4,0.5
+2023-04-29,Reading,Wigan Athletic,1,1,2023,2.1,1.7
+2023-04-29,Bristol City,Burnley,1,2,2023,0.7,1.4
+2023-04-29,Sunderland,Watford,2,2,2023,1.5,0.9
+2023-05-08,Norwich City,Blackpool,0,1,2023,1.9,0.8
+2023-05-08,Huddersfield,Reading,2,0,2023,1.0,0.5
+2023-05-08,Watford,Stoke City,2,0,2023,1.3,1.0
+2023-08-05,Swansea City,Birmingham City,1,1,2024,1.3,0.8
+2023-08-05,Norwich City,Hull City,2,1,2024,2.6,0.4
+2023-08-05,Middlesbrough,Millwall,0,1,2024,0.8,1.2
+2023-08-06,Sunderland,Ipswich Town,1,2,2024,1.9,1.2
+2023-08-12,Millwall,Bristol City,0,1,2024,0.5,0.9
+2023-08-12,Ipswich Town,Stoke City,2,0,2024,2.0,0.6
+2023-08-12,Southampton,Norwich City,4,4,2024,3.7,2.0
+2023-08-12,Birmingham City,Leeds United,1,0,2024,1.6,0.4
+2023-08-19,Middlesbrough,Huddersfield,1,1,2024,2.0,1.2
+2023-08-19,Bristol City,Birmingham City,0,2,2024,0.8,1.3
+2023-08-19,Stoke City,Watford,1,0,2024,0.9,0.7
+2023-08-20,Norwich City,Millwall,3,1,2024,1.7,0.5
+2023-08-25,Hull City,Bristol City,1,1,2024,1.5,3.6
+2023-08-26,Huddersfield,Norwich City,0,4,2024,1.0,2.5
+2023-08-26,Millwall,Stoke City,1,0,2024,1.0,1.6
+2023-08-26,Ipswich Town,Leeds United,3,4,2024,2.4,1.6
+2023-09-02,Swansea City,Bristol City,1,2,2024,1.4,2.3
+2023-09-02,Sunderland,Southampton,5,0,2024,1.9,0.8
+2023-09-02,Birmingham City,Millwall,1,1,2024,1.7,0.5
+2023-09-16,Watford,Birmingham City,2,0,2024,0.4,0.8
+2023-09-16,Norwich City,Stoke City,1,0,2024,1.2,1.2
+2023-09-17,Millwall,Leeds United,0,3,2024,0.4,2.3
+2023-09-19,Southampton,Ipswich Town,0,1,2024,0.8,0.7
+2023-09-20,Hull City,Leeds United,0,0,2024,1.3,1.5
+2023-09-20,Huddersfield,Stoke City,2,2,2024,1.0,2.3
+2023-09-23,Middlesbrough,Southampton,2,1,2024,3.0,1.4
+2023-09-23,Leeds United,Watford,3,0,2024,2.6,0.2
+2023-09-24,Stoke City,Hull City,1,3,2024,0.6,1.3
+2023-09-30,Southampton,Leeds United,3,1,2024,1.5,0.9
+2023-09-30,Watford,Middlesbrough,2,3,2024,1.3,1.3
+2023-09-30,Huddersfield,Ipswich Town,1,1,2024,1.2,1.3
+2023-09-30,Bristol City,Stoke City,2,3,2024,1.3,1.0
+2023-09-30,Millwall,Swansea City,0,3,2024,1.5,1.2
+2023-09-30,Norwich City,Birmingham City,2,0,2024,1.3,1.1
+2023-10-03,Ipswich Town,Hull City,3,0,2024,1.2,0.9
+2023-10-03,Birmingham City,Huddersfield,4,1,2024,1.7,2.1
+2023-10-03,Stoke City,Southampton,0,1,2024,0.7,0.9
+2023-10-04,Swansea City,Norwich City,2,1,2024,2.5,1.6
+2023-10-04,Sunderland,Watford,2,0,2024,1.2,0.4
+2023-10-07,Sunderland,Middlesbrough,0,4,2024,0.5,2.4
+2023-10-07,Leeds United,Bristol City,2,1,2024,2.5,0.5
+2023-10-07,Millwall,Hull City,2,2,2024,1.2,1.1
+2023-10-21,Hull City,Southampton,1,2,2024,1.2,1.5
+2023-10-21,Norwich City,Leeds United,2,3,2024,0.9,1.5
+2023-10-21,Middlesbrough,Birmingham City,1,0,2024,2.0,0.2
+2023-10-21,Stoke City,Sunderland,2,1,2024,0.7,1.9
+2023-10-24,Swansea City,Watford,0,1,2024,0.7,0.7
+2023-10-24,Norwich City,Middlesbrough,1,2,2024,0.5,1.3
+2023-10-25,Birmingham City,Hull City,0,2,2024,0.6,1.2
+2023-10-25,Bristol City,Ipswich Town,0,1,2024,0.8,1.7
+2023-10-25,Stoke City,Leeds United,1,0,2024,0.8,1.8
+2023-10-28,Southampton,Birmingham City,3,1,2024,2.3,0.6
+2023-10-28,Leeds United,Huddersfield,4,1,2024,1.7,0.9
+2023-10-28,Middlesbrough,Stoke City,0,2,2024,1.0,1.4
+2023-10-28,Watford,Millwall,2,2,2024,2.1,0.9
+2023-10-28,Sunderland,Norwich City,3,1,2024,2.6,0.7
+2023-11-04,Millwall,Southampton,0,1,2024,0.5,1.1
+2023-11-04,Birmingham City,Ipswich Town,2,2,2024,0.9,1.6
+2023-11-04,Huddersfield,Watford,0,0,2024,0.1,0.4
+2023-11-04,Swansea City,Sunderland,0,0,2024,0.9,1.9
+2023-11-11,Sunderland,Birmingham City,3,1,2024,3.0,1.3
+2023-11-11,Ipswich Town,Swansea City,3,2,2024,3.8,1.6
+2023-11-11,Hull City,Huddersfield,1,0,2024,1.4,0.1
+2023-11-25,Huddersfield,Southampton,1,1,2024,0.5,1.5
+2023-11-25,Bristol City,Middlesbrough,3,2,2024,1.9,0.8
+2023-11-25,Swansea City,Hull City,2,2,2024,1.3,1.4
+2023-11-28,Watford,Norwich City,3,2,2024,1.6,0.6
+2023-11-29,Leeds United,Swansea City,3,1,2024,2.4,0.3
+2023-11-29,Sunderland,Huddersfield,1,2,2024,2.6,0.9
+2023-11-29,Southampton,Bristol City,1,0,2024,0.7,0.8
+2023-11-29,Ipswich Town,Millwall,3,1,2024,1.3,0.4
+2023-12-02,Swansea City,Huddersfield,1,1,2024,1.6,0.3
+2023-12-02,Millwall,Sunderland,1,1,2024,0.8,1.6
+2023-12-02,Hull City,Watford,1,2,2024,1.9,0.6
+2023-12-02,Leeds United,Middlesbrough,3,2,2024,3.0,1.5
+2023-12-03,Bristol City,Norwich City,1,2,2024,1.1,1.1
+2023-12-09,Middlesbrough,Ipswich Town,0,2,2024,0.5,0.9
+2023-12-09,Huddersfield,Bristol City,1,1,2024,0.4,1.1
+2023-12-09,Watford,Southampton,1,1,2024,0.6,0.8
+2023-12-12,Watford,Ipswich Town,1,2,2024,1.5,1.8
+2023-12-12,Stoke City,Swansea City,1,1,2024,2.7,0.7
+2023-12-12,Sunderland,Leeds United,1,0,2024,1.2,0.6
+2023-12-13,Middlesbrough,Hull City,1,2,2024,1.3,1.2
+2023-12-16,Ipswich Town,Norwich City,2,2,2024,2.1,0.8
+2023-12-16,Swansea City,Middlesbrough,1,2,2024,1.3,1.1
+2023-12-16,Bristol City,Sunderland,1,0,2024,1.0,1.0
+2023-12-16,Millwall,Huddersfield,1,1,2024,1.4,1.5
+2023-12-22,Bristol City,Hull City,3,2,2024,1.6,1.8
+2023-12-23,Leeds United,Ipswich Town,4,0,2024,1.9,0.1
+2023-12-23,Stoke City,Millwall,0,0,2024,0.9,0.3
+2023-12-23,Norwich City,Huddersfield,2,0,2024,2.3,0.1
+2023-12-26,Southampton,Swansea City,5,0,2024,2.0,0.4
+2023-12-26,Hull City,Sunderland,0,1,2024,0.8,1.0
+2023-12-26,Watford,Bristol City,1,4,2024,0.9,1.3
+2023-12-26,Birmingham City,Stoke City,1,3,2024,1.6,1.2
+2023-12-29,Watford,Stoke City,1,1,2024,1.4,0.8
+2023-12-29,Birmingham City,Bristol City,0,0,2024,0.1,1.1
+2023-12-29,Millwall,Norwich City,1,0,2024,2.2,0.6
+2023-12-29,Huddersfield,Middlesbrough,1,2,2024,0.8,1.4
+2024-01-01,Leeds United,Birmingham City,3,0,2024,2.8,0.5
+2024-01-01,Stoke City,Ipswich Town,0,0,2024,0.3,0.6
+2024-01-01,Bristol City,Millwall,0,1,2024,0.5,0.6
+2024-01-01,Norwich City,Southampton,1,1,2024,0.8,2.5
+2024-01-12,Hull City,Norwich City,1,2,2024,1.0,1.4
+2024-01-13,Birmingham City,Swansea City,2,2,2024,1.6,0.7
+2024-01-13,Millwall,Middlesbrough,1,3,2024,1.1,2.3
+2024-01-13,Ipswich Town,Sunderland,2,1,2024,2.1,0.8
+2024-01-19,Sunderland,Hull City,0,1,2024,0.7,0.1
+2024-01-20,Swansea City,Southampton,1,3,2024,2.2,3.3
+2024-01-20,Bristol City,Watford,1,1,2024,1.2,1.4
+2024-01-20,Stoke City,Birmingham City,1,2,2024,2.3,0.6
+2024-01-24,Leeds United,Norwich City,1,0,2024,1.5,0.5
+2024-01-27,Sunderland,Stoke City,3,1,2024,1.3,1.0
+2024-02-02,Bristol City,Leeds United,0,1,2024,0.4,1.1
+2024-02-03,Hull City,Millwall,1,0,2024,0.5,0.4
+2024-02-04,Middlesbrough,Sunderland,1,1,2024,1.6,1.1
+2024-02-10,Hull City,Swansea City,0,1,2024,0.7,0.7
+2024-02-10,Middlesbrough,Bristol City,1,2,2024,1.8,1.4
+2024-02-10,Southampton,Huddersfield,5,3,2024,1.5,1.2
+2024-02-13,Swansea City,Leeds United,0,4,2024,0.5,1.9
+2024-02-13,Norwich City,Watford,4,2,2024,1.9,1.5
+2024-02-13,Bristol City,Southampton,3,1,2024,1.2,1.8
+2024-02-14,Huddersfield,Sunderland,1,0,2024,1.4,0.8
+2024-02-14,Millwall,Ipswich Town,0,4,2024,0.9,1.7
+2024-02-17,Huddersfield,Hull City,1,2,2024,0.7,0.7
+2024-02-17,Birmingham City,Sunderland,2,1,2024,1.3,1.1
+2024-02-17,Swansea City,Ipswich Town,1,2,2024,1.4,1.3
+2024-02-20,Southampton,Hull City,1,2,2024,1.5,1.8
+2024-02-24,Watford,Huddersfield,1,2,2024,1.2,0.8
+2024-02-24,Sunderland,Swansea City,1,2,2024,1.1,2.2
+2024-02-24,Ipswich Town,Birmingham City,3,1,2024,2.4,0.5
+2024-02-24,Southampton,Millwall,1,2,2024,1.5,1.1
+2024-03-02,Huddersfield,Leeds United,1,1,2024,1.2,1.9
+2024-03-02,Birmingham City,Southampton,3,4,2024,0.8,2.4
+2024-03-02,Norwich City,Sunderland,1,0,2024,1.3,0.6
+2024-03-02,Stoke City,Middlesbrough,2,0,2024,1.2,0.6
+2024-03-02,Millwall,Watford,1,0,2024,0.5,0.6
+2024-03-05,Leeds United,Stoke City,1,0,2024,2.3,0.9
+2024-03-05,Hull City,Birmingham City,1,1,2024,1.4,0.4
+2024-03-05,Ipswich Town,Bristol City,3,2,2024,2.8,0.9
+2024-03-06,Watford,Swansea City,1,1,2024,2.8,1.7
+2024-03-06,Middlesbrough,Norwich City,3,1,2024,1.6,1.0
+2024-03-09,Southampton,Sunderland,4,2,2024,3.2,0.6
+2024-03-09,Millwall,Birmingham City,1,0,2024,0.8,1.1
+2024-03-10,Bristol City,Swansea City,1,0,2024,0.5,0.6
+2024-03-12,Birmingham City,Middlesbrough,0,1,2024,0.4,1.3
+2024-03-16,Birmingham City,Watford,0,1,2024,1.9,1.4
+2024-03-16,Stoke City,Norwich City,0,3,2024,0.9,2.1
+2024-03-17,Leeds United,Millwall,2,0,2024,1.5,0.6
+2024-03-29,Hull City,Stoke City,0,2,2024,0.7,1.4
+2024-03-29,Southampton,Middlesbrough,1,1,2024,2.0,0.5
+2024-03-29,Watford,Leeds United,2,2,2024,0.7,1.0
+2024-04-01,Stoke City,Huddersfield,1,1,2024,1.1,0.7
+2024-04-01,Ipswich Town,Southampton,3,2,2024,0.9,1.3
+2024-04-01,Leeds United,Hull City,3,1,2024,2.9,0.6
+2024-04-06,Norwich City,Ipswich Town,1,0,2024,0.5,0.8
+2024-04-06,Middlesbrough,Swansea City,2,0,2024,1.2,0.7
+2024-04-06,Sunderland,Bristol City,0,0,2024,1.6,0.8
+2024-04-06,Huddersfield,Millwall,1,0,2024,1.4,1.0
+2024-04-09,Leeds United,Sunderland,0,0,2024,0.5,0.2
+2024-04-10,Ipswich Town,Watford,0,0,2024,0.7,0.3
+2024-04-10,Hull City,Middlesbrough,2,2,2024,1.7,1.8
+2024-04-10,Swansea City,Stoke City,3,0,2024,1.8,0.3
+2024-04-13,Southampton,Watford,3,2,2024,1.8,0.8
+2024-04-13,Bristol City,Huddersfield,1,1,2024,1.5,1.8
+2024-04-13,Ipswich Town,Middlesbrough,1,1,2024,2.1,1.3
+2024-04-20,Norwich City,Bristol City,1,1,2024,1.3,1.7
+2024-04-20,Huddersfield,Swansea City,0,4,2024,0.5,2.4
+2024-04-20,Sunderland,Millwall,0,1,2024,0.8,0.1
+2024-04-20,Watford,Hull City,0,0,2024,1.1,2.3
+2024-04-22,Middlesbrough,Leeds United,3,4,2024,1.1,2.5
+2024-04-27,Huddersfield,Birmingham City,1,1,2024,1.1,1.1
+2024-04-27,Southampton,Stoke City,0,1,2024,1.7,1.9
+2024-04-27,Norwich City,Swansea City,2,2,2024,3.0,1.3
+2024-04-27,Watford,Sunderland,1,0,2024,0.4,1.5
+2024-04-27,Hull City,Ipswich Town,3,3,2024,2.2,2.0
+2024-05-04,Leeds United,Southampton,1,2,2024,0.9,1.1
+2024-05-04,Middlesbrough,Watford,3,1,2024,2.2,1.0
+2024-05-04,Stoke City,Bristol City,4,0,2024,2.0,1.0
+2024-05-04,Ipswich Town,Huddersfield,2,0,2024,1.7,0.1
+2024-05-04,Birmingham City,Norwich City,1,0,2024,1.2,0.1
+2024-05-04,Swansea City,Millwall,0,1,2024,1.4,0.8
