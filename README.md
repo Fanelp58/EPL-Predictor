@@ -1,25 +1,24 @@
+# Project: Football Result Prediction
 
-# Projet : Prédiction des Résultats de Football
+## Context
 
-## Contexte
+Football is a sport in which predicting outcomes is particularly complex. The result of a match depends on a multitude of interconnected factors: the historical performance of the teams, the significant home-field advantage, recent form, and advanced statistics such as shots and expected goals (xG).
 
-Le football est un sport où la prédiction des résultats est particulièrement complexe. L'issue d'un match dépend d'une multitude de facteurs interconnectés : les performances historiques des équipes, l'avantage significatif de jouer à domicile, la forme récente, ainsi que des statistiques avancées comme les tirs et les buts attendus (xG).
+This project aims to develop a sophisticated prediction model for match scores in major English leagues (Premier League, Championship).
 
-Ce projet vise à développer un modèle de prédiction sophistiqué pour les scores des matchs des principales ligues anglaises (Premier League, Championship).
+## Methodological Approach
 
-## Approche Méthodologique
+Our approach relies on combining two powerful techniques to capture both the fundamental strengths of the teams and their recent dynamics:
 
-Notre approche repose sur la combinaison de deux techniques puissantes pour capturer à la fois les forces fondamentales des équipes et leur dynamique récente :
+*   **The Dixon-Coles Model:** This forms the core of our system. It is a well-established probabilistic approach that models match scores by estimating:
+*   The **attacking strength** of each team. 
+*   The **defensive strength** of each team. 
+*   The **home-field advantage**.
 
-*   **Le modèle Dixon-Coles :** Il s'agit du cœur de notre système. C'est une approche probabiliste reconnue qui modélise le score d'un match en estimant :
-    *   La **force offensive** de chaque équipe.
-    *   La **force défensive** de chaque équipe.
-    *   L'**avantage de jouer à domicile**.
+*   **Integration of Dynamic Features:** To refine predictions and account for current form, the base model is enhanced with additional variables. These are calculated over a **sliding window** of previous matches and include:
+*   Average **expected goals (xG)** scored. 
+*   Average **expected goals conceded (xGC)**.
 
-*   **L'intégration de caractéristiques dynamiques :** Pour affiner les prédictions et tenir compte de la forme actuelle, le modèle de base est enrichi avec des variables supplémentaires. Celles-ci sont calculées sur une **fenêtre glissante** des matchs précédents et incluent :
-    *   Les **buts attendus (xG)** marqués en moyenne.
-    *   Les **buts encaissés attendus (xGC)** en moyenne.
+## Ultimate Goal
 
-## Objectif Final
-
-L'objectif est de construire un modèle capable de fournir des **prédictions de scores fiables et nuancées**, tout en conservant une structure **interprétable**. Cette interprétabilité est cruciale pour que les équipes, les analystes sportifs et les parieurs puissent comprendre les forces et faiblesses qui sous-tendent une prédiction.
+The objective is to build a model capable of providing **reliable and nuanced score predictions** while maintaining an **interpretable** structure. This interpretability is crucial, as it allows teams, sports analysts, and bettors to understand the strengths and weaknesses that underpin a given prediction.
