@@ -98,7 +98,9 @@ def train_model_for_league(league, csv_path, model_path):
     cutoff_date = latest_date - pd.DateOffset(years=TRAINING_YEARS)
     df_train = df_full[df_full['Date'] >= cutoff_date].copy()
     df_train = create_xg_rolling_features_for_training(df_train, ROLLING_WINDOW_SIZE_TRAIN)
-    teams_in_league_train = sorted(df_train['HomeTeam'].unique())
+    teams_in_league_train = sorted(
+        set(df_train['HomeTeam'].unique()).union(set(df_train['AwayTeam'].unique()))
+    )
     num_teams = len(teams_in_league_train)
 
     initial_alphas = np.full(num_teams, 0.0)
@@ -138,6 +140,18 @@ def train_model_for_league(league, csv_path, model_path):
     if opt_result.success:
         print("Optimisation réussie.")
         params = opt_result.x
+        df_sorted = df_train.sort_values('Date')
+        xg_form = {}
+        for team in teams_in_league_train:
+            h_rows = df_sorted[df_sorted['HomeTeam'] == team][['Date', 'xG_Home', 'xG_Away']].rename(
+                columns={'xG_Home': 'xGS', 'xG_Away': 'xGC'}
+            )
+            a_rows = df_sorted[df_sorted['AwayTeam'] == team][['Date', 'xG_Away', 'xG_Home']].rename(
+                columns={'xG_Away': 'xGS', 'xG_Home': 'xGC'}
+            )
+            recent = pd.concat([h_rows, a_rows]).sort_values('Date').tail(ROLLING_WINDOW_SIZE_TRAIN)
+            if not recent.empty:
+                xg_form[team] = (float(recent['xGS'].mean()), float(recent['xGC'].mean()))
         model_artifacts = {
             'alphas': dict(zip(teams_in_league_train, params[0:num_teams])),
             'betas': dict(zip(teams_in_league_train, params[num_teams:2 * num_teams])),
@@ -147,7 +161,8 @@ def train_model_for_league(league, csv_path, model_path):
             'rf_window_size': ROLLING_WINDOW_SIZE_TRAIN,
             'trained_teams': teams_in_league_train,
             'feature_names': rf_feature_names_for_opt,
-            'l2_strength': L2_REGULARIZATION_STRENGTH # Sauvegarder la force de régularisation utilisée
+            'l2_strength': L2_REGULARIZATION_STRENGTH,
+            'xg_form': xg_form,
         }
         joblib.dump(model_artifacts, model_path)
         print(f"Modèle sauvegardé dans : {model_path}")
@@ -156,11 +171,12 @@ def train_model_for_league(league, csv_path, model_path):
         print(opt_result.message)
 
 if __name__ == "__main__":
-    MODELS_DIR_REL, DATA_DIR_REL = "models_dixon_coles_rf", "data"
-    if not os.path.exists(MODELS_DIR_REL): os.makedirs(MODELS_DIR_REL)
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+    MODELS_DIR_REL = os.path.join(BASE_DIR, "models")
+    DATA_DIR_REL = os.path.join(BASE_DIR, "data")
+    os.makedirs(MODELS_DIR_REL, exist_ok=True)
     leagues_to_train = {"Premier League": "combined_data_pl.csv", "Championship": "combined_data_ch.csv"}
     for league, filename in leagues_to_train.items():
         csv_path = os.path.join(DATA_DIR_REL, filename)
-        # On peut changer le nom du modèle pour refléter la régularisation
         model_path = os.path.join(MODELS_DIR_REL, f'model_dc_rf_reg_{league.replace(" ", "_")}.joblib')
         train_model_for_league(league, csv_path, model_path)
